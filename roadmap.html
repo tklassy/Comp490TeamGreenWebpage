@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The proposed system design, the first technical milestone, and the order of work across COMP 490 and COMP 491.">
+  <meta name="theme-color" content="#c7dabf">
+  <title>Architecture and Roadmap | Resellio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">Resellio</a>
+      <span class="course-tag">Team Green · COMP 490</span>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="management.html">Management</a>
+      <a href="roadmap.html" aria-current="page">Roadmap</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="reference.html">Reference</a>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Architecture and Roadmap</h1>
+        <p>The proposed system design, the first technical milestone, and the order of work across COMP 490 and COMP 491.</p>
+      </div>
+    </header>
+    <div class="wrap page-content">
+<section aria-labelledby="technical-vision">
+  <h2 id="technical-vision">Proposed architecture</h2>
+  <p>Resellio's technical plan separates the seller interface, image analysis, product data, market research, and listing generation. The first version can keep these components in one codebase while giving each a clear responsibility.</p>
+  <ol>
+    <li><strong>Seller interface.</strong> Accept item photos and display suggested identification, price evidence, and an editable listing.</li>
+    <li><strong>Analysis API.</strong> Accept an image, request recognition from the vision service, and return a structured result.</li>
+    <li><strong>Product normalization.</strong> Validate fields such as category, brand, model, and condition. Preserve uncertainty so the interface can ask for corrections.</li>
+    <li><strong>Market research and pricing.</strong> Use product details to match relevant items. Filter mismatches and extreme outliers, then use a median and condition adjustments as a starting point.</li>
+    <li><strong>Listing generation and export.</strong> Draft the title and description from the reviewed details. Let the seller edit and export the result. A marketplace adapter can handle publication when an authorized integration is available.</li>
+  </ol>
+
+  <div class="table-scroll">
+    <table>
+      <caption>Proposed technology choices and documented development status</caption>
+      <thead><tr><th scope="col">Layer</th><th scope="col">Direction</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Frontend</th><td>The repository contains a React and TypeScript starter built with Vite. The planning document proposes Next.js as an option for the fuller seller interface.</td></tr>
+        <tr><th scope="row">Backend</th><td>Python and FastAPI with a JSON interface are proposed for coordinating the analysis and listing workflow.</td></tr>
+        <tr><th scope="row">Image recognition</th><td>The proposed first pass uses a multimodal vision API. A custom model can be evaluated later if needed.</td></tr>
+        <tr><th scope="row">Data and photos</th><td>PostgreSQL is proposed for structured records, with separate image storage as the application adds persistence.</td></tr>
+        <tr><th scope="row">External services</th><td>Comparable-price sources, listing generation, and authorized marketplace connections fit behind separate interfaces as integration work progresses.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section aria-labelledby="proof-of-concept">
+  <h2 id="proof-of-concept">First proof of concept</h2>
+  <p>The first technical milestone is a working path from one real item photo to structured product information displayed on screen. The repository shows the frontend starter, and the project review describes the proof of concept as planned.</p>
+  <ol>
+    <li>Upload a photo through a basic web page.</li>
+    <li>Receive it at the backend and send it to the vision service.</li>
+    <li>Validate the returned identity fields against an agreed JSON format.</li>
+    <li>Display the product category, brand, and suggested model. Call attention to fields that need review.</li>
+  </ol>
+  <p>Completion evidence would be a repeatable run that connects each of these steps and shows what the interface does when identification is uncertain or the service fails.</p>
+  <h3>Illustrative analysis response</h3>
+  <p>This sample shows the shape of a response for a used console. It uses invented values for illustration.</p>
+  <pre><code>{
+  "category": "Video game console",
+  "brand": "Example brand",
+  "model": null,
+  "needs_review": ["model"],
+  "suggested_next_step": "Check the label or add another photo."
+}</code></pre>
+</section>
+
+<section aria-labelledby="delivery-roadmap">
+  <h2 id="delivery-roadmap">Phased delivery roadmap</h2>
+  <p>The sequence starts with recognition and tests market data early. Later work depends on what the team learns from those two sources of uncertainty.</p>
+  <div class="table-scroll">
+    <table>
+      <caption>Proposed milestones</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">Planned work</th><th scope="col">Evidence to collect</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1. Foundation and recognition</th><td>Set up frontend and backend development, prove communication with a sample response, then connect real photo analysis.</td><td>An uploaded photo produces validated product fields that appear in the browser.</td></tr>
+        <tr><th scope="row">2. Identification review and pricing</th><td>Add corrections for uncertain fields, research a usable comparable-data source, and implement a basic price recommendation.</td><td>A seller can correct the model and see the comparisons behind a price. With too few matches, the seller can name a price and continue.</td></tr>
+        <tr><th scope="row">3. Listing draft and export</th><td>Generate a title and description, provide a review screen, and add copy or download.</td><td>A seller can complete the photo-to-draft workflow with a single item.</td></tr>
+        <tr><th scope="row">4. Storage and repeated use</th><td>Add image storage and saved drafts. Explore secure accounts, listing history, and multiple photos per item as the core workflow stabilizes.</td><td>Sellers can reopen the right listing with its photos and product details attached.</td></tr>
+        <tr><th scope="row">5. Integration and scale</th><td>Evaluate bulk scanning, further recognition and pricing improvements, one authorized marketplace integration, and a hosted deployment.</td><td>Core flows pass repeatable tests. Any added publishing integration confirms results and handles failures.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Team Green's roadmap assigns COMP 490 to proving the core workflow and COMP 491 to improving reliability, usability, and integrations.</p>
+</section>
+
+<section aria-labelledby="testing">
+  <h2 id="testing">Testing and engineering safeguards</h2>
+  <ul>
+    <li>Test recognition with labeled photos of real items and track category, brand, and exact-model accuracy separately.</li>
+    <li>Test price recommendations against observed comparisons and record cases with too few reliable matches.</li>
+    <li>Observe whether sellers can correct an uncertain result and finish an editable draft. Track completion time and corrections.</li>
+    <li>Validate uploaded files and API results. Keep API keys out of source code, set usage limits, and log request failures and estimated costs.</li>
+    <li>Use service checks and end-to-end runs to verify what works at each milestone.</li>
+  </ul>
+  <p>See the <a href="product.html">product scope</a> for seller requirements and the <a href="management.html">project management page</a> for prioritization and risks.</p>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Resellio · Team Green · COMP 490</p>
+      <a href="reference.html">Project reference</a>
+    </div>
+  </footer>
+</body>
+</html>

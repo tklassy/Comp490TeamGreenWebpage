@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How sprint planning, priorities, ownership, and risk shaped the Resellio backlog.">
+  <meta name="theme-color" content="#c7dabf">
+  <title>Project Management | Resellio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">Resellio</a>
+      <span class="course-tag">Team Green · COMP 490</span>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="management.html" aria-current="page">Management</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="reference.html">Reference</a>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Project Management</h1>
+        <p>How sprint planning, priorities, ownership, and risk shaped the Resellio backlog.</p>
+      </div>
+    </header>
+    <div class="wrap page-content">
+<section id="delivery">
+  <h2>How Team Green organized the work</h2>
+  <p>The team used weekly meetings, shared notes, status reports, and retrospectives to turn a broad idea into a project that could be built in stages. Miro supported brainstorming, Jira tracked sprint work, and GitHub held source code. The planning documents group work into product epics, with stories and tasks that can be reassigned as the team learns more.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Decisions and lessons from the project records</caption>
+      <thead><tr><th scope="col">Stage</th><th scope="col">What the team learned</th><th scope="col">How that informs delivery</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Sprint 1</th><td>The team identified its strengths and considered alternatives, including e-commerce and smart parking.</td><td>Keep weekly reporting and shared notes. Assign explicit follow-up tasks after meetings.</td></tr>
+        <tr><th scope="row">Sprint 2</th><td>The team chose the photo-to-listing project and began defining the minimum viable product (MVP).</td><td>Use Jira and GitHub, give work owners and due dates, and test the vision assumptions early.</td></tr>
+        <tr><th scope="row">Week 3 and Sprint 4</th><td>Roles and implementation work remained unsettled. Waiting for every decision was holding up prototyping.</td><td>Keep the scope small, start with the narrowest prototype, and refine choices as evidence arrives.</td></tr>
+        <tr><th scope="row">Sprint 5</th><td>The team reiterated the need to choose an initial stack and begin the MVP prototype. Weekly meetings, open feedback, and retrospectives were worth keeping.</td><td>Break the first build into owner-assigned tasks that each demonstrate an observable result.</td></tr>
+        <tr><th scope="row">Presentation 1 retrospective</th><td>The team estimated the balance at roughly 70% business and 30% technical. It wanted a stronger opening, clearer evidence, and more time to rehearse.</td><td>Use one seller journey, show decisions in the slide flow, and plan one dry run with the whole team.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>See the <a href="presentations.html">presentation summaries</a> for the talk structure and the <a href="roadmap.html">roadmap</a> for delivery milestones.</p>
+</section>
+
+<section id="rice">
+  <h2>RICE prioritization</h2>
+  <p>Team Green compared estimated reach, impact, and confidence with effort in person-weeks. The calculation is <strong>(reach × impact × confidence) ÷ effort</strong>, with confidence entered as a decimal. Reach uses an illustrative baseline of 100 active sellers per month. The scores are planning estimates. Reach and impact still need to be validated with sellers.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>RICE assumptions and proposed feature scores</caption>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Feature</th><th scope="col">Reach / month</th><th scope="col">Impact</th><th scope="col">Confidence</th><th scope="col">Effort (person-weeks)</th><th scope="col">Score</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><th scope="row">Single-item photo upload</th><td>100</td><td>3</td><td>90%</td><td>2</td><td>135.0</td></tr>
+        <tr><td>2</td><th scope="row">Listing review, editing, and uncertainty confirmation</th><td>100</td><td>2</td><td>90%</td><td>2</td><td>90.0</td></tr>
+        <tr><td>3</td><th scope="row">Generic listing export or copy</th><td>80</td><td>2</td><td>90%</td><td>2</td><td>72.0</td></tr>
+        <tr><td>4</td><th scope="row">AI listing generation</th><td>100</td><td>3</td><td>70%</td><td>3</td><td>70.0</td></tr>
+        <tr><td>5</td><th scope="row">Product recognition and structured data</th><td>100</td><td>3</td><td>60%</td><td>4</td><td>45.0</td></tr>
+        <tr><td>6</td><th scope="row">Comparable-product search</th><td>100</td><td>3</td><td>50%</td><td>4</td><td>37.5</td></tr>
+        <tr><td>7</td><th scope="row">Market-based price recommendation</th><td>100</td><td>2</td><td>70%</td><td>4</td><td>35.0</td></tr>
+        <tr><td>8</td><th scope="row">Multiple photographs per item</th><td>60</td><td>2</td><td>70%</td><td>3</td><td>28.0</td></tr>
+        <tr><td>9</td><th scope="row">Accounts, saved drafts, and listing history</th><td>60</td><td>2</td><td>70%</td><td>5</td><td>16.8</td></tr>
+        <tr><td>10</td><th scope="row">Direct publishing to one marketplace</th><td>60</td><td>2</td><td>40%</td><td>6</td><td>8.0</td></tr>
+        <tr><td>11</td><th scope="row">Bulk scanning and processing queue</th><td>25</td><td>2</td><td>50%</td><td>5</td><td>5.0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For example, generic export scored <strong>72</strong> because 80 × 2 × 0.90 ÷ 2 = 72. It delivers a draft the seller can use while avoiding marketplace authorization and platform-specific fields. Direct publishing scored <strong>8</strong> because the estimate included more effort and lower confidence in the integration.</p>
+  <p>Build order also depends on prerequisites. Validate photo recognition and access to credible comparable prices early because the workflow depends on them. The team can revisit the scores after it has better evidence about usage, integration effort, and recognition quality.</p>
+</section>
+
+<section id="raci">
+  <h2>RACI and ownership</h2>
+  <p>Team Green considered assigning work by strengths, having the sprint lead assign tasks, and allowing the team to self-assign. The proposed matrix gives each major epic a clear owner. Sprint stories and tasks can move between team members as needed, while accountability for the epic stays visible.</p>
+  <dl>
+    <dt><strong>R · Responsible</strong></dt><dd>Performs or coordinates the work.</dd>
+    <dt><strong>A · Accountable</strong></dt><dd>Owns the result and checks that it meets the requirements and acceptance criteria.</dd>
+    <dt><strong>C · Consulted</strong></dt><dd>Gives input before a decision or helps with a dependency.</dd>
+    <dt><strong>I · Informed</strong></dt><dd>Receives updates on progress and decisions.</dd>
+  </dl>
+  <div class="table-wrap">
+    <table>
+      <caption>Draft distribution by backlog epic</caption>
+      <thead><tr><th scope="col">Epic</th><th scope="col">Member 1</th><th scope="col">Member 2</th><th scope="col">Member 3</th><th scope="col">Member 4</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Camera and object recognition</th><td>R</td><td>C</td><td>A</td><td>I</td></tr>
+        <tr><th scope="row">Bulk scanning</th><td>C</td><td>A</td><td>R</td><td>I</td></tr>
+        <tr><th scope="row">Market research and pricing</th><td>C</td><td>I</td><td>R</td><td>A</td></tr>
+        <tr><th scope="row">Automated listing generation</th><td>A</td><td>R</td><td>C</td><td>I</td></tr>
+        <tr><th scope="row">Marketplace integration</th><td>R</td><td>C</td><td>I</td><td>A</td></tr>
+        <tr><th scope="row">Account system</th><td>A</td><td>R</td><td>I</td><td>C</td></tr>
+        <tr><th scope="row">Listing management</th><td>C</td><td>R</td><td>A</td><td>I</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="risks">
+  <h2>Risk register and proposed responses</h2>
+  <p>The team described each risk as a cause, an uncertain event, and a possible impact. Probability and impact are planning estimates on a 0–1 scale. The score is their product, rounded to two decimal places.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>Ten documented risks, ordered by estimated score</caption>
+      <thead><tr><th scope="col">Risk and possible impact</th><th scope="col">Probability</th><th scope="col">Impact</th><th scope="col">Score</th><th scope="col">Priority</th><th scope="col">Proposed response</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Underestimating scope or complexity may lead to missed deadlines or scope cuts.</th><td>0.75</td><td>0.85</td><td>0.64</td><td>High</td><td>Protect the MVP, estimate sprint work, and move nonessential features to the later backlog.</td></tr>
+        <tr><th scope="row">Limited vision experience may delay a working recognition workflow.</th><td>0.65</td><td>0.85</td><td>0.55</td><td>High</td><td>Test on sample items early, compare providers, and keep an alternative recognition approach.</td></tr>
+        <tr><th scope="row">Competing commitments may leave planned work unfinished.</th><td>0.65</td><td>0.75</td><td>0.49</td><td>High</td><td>Assign work during planning, balance workloads, and raise delays early.</td></tr>
+        <tr><th scope="row">Incorrect recognition may create misleading listings and reduce buyer trust.</th><td>0.60</td><td>0.80</td><td>0.48</td><td>High</td><td>Flag uncertainty and let the seller confirm or correct item details before using them.</td></tr>
+        <tr><th scope="row">Concentrating knowledge with one contributor may delay work when that person is unavailable.</th><td>0.50</td><td>0.80</td><td>0.40</td><td>Medium</td><td>Document decisions, use code reviews, and have at least two team members understand each critical area.</td></tr>
+        <tr><th scope="row">Existing alternatives may make the product difficult to differentiate.</th><td>0.55</td><td>0.65</td><td>0.36</td><td>Medium</td><td>Compare workflows and focus on concrete seller problems that existing options handle poorly.</td></tr>
+        <tr><th scope="row">Weak security practices may expose user or account information.</th><td>0.30</td><td>0.90</td><td>0.27</td><td>Medium</td><td>Use secure authentication, limit permissions, protect secrets, and review dependencies.</td></tr>
+        <tr><th scope="row">Underestimating cloud and software costs may reduce available scope.</th><td>0.45</td><td>0.60</td><td>0.27</td><td>Medium</td><td>Estimate spending early and identify lower-cost or student-tier options.</td></tr>
+        <tr><th scope="row">API billing configuration may allow usage to exceed the budget.</th><td>0.35</td><td>0.70</td><td>0.25</td><td>Medium</td><td>Set budgets, quotas, and alerts before relying on paid APIs.</td></tr>
+        <tr><th scope="row">Repository mistakes may cause lost work and rework.</th><td>0.25</td><td>0.85</td><td>0.21</td><td>Low</td><td>Use regular commits, reviewed changes, access controls, and backups.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Resellio · Team Green · COMP 490</p>
+      <a href="reference.html">Project reference</a>
+    </div>
+  </footer>
+</body>
+</html>

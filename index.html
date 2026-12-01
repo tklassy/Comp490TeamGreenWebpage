@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resellio project overview, decisions, and course work from Team Green.">
+  <meta name="theme-color" content="#c7dabf">
+  <title>Team Green project | Resellio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">Resellio</a>
+      <span class="course-tag">Team Green · COMP 490</span>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="product.html">Product</a>
+      <a href="management.html">Management</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="reference.html">Reference</a>
+    </div>
+  </nav>
+  <main id="main-content">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">A student resale project</p>
+          <h1 id="hero-title">From item photos to an editable listing</h1>
+          <p>Resellio is Team Green’s plan for helping occasional sellers identify used items, compare prices, and draft listings they can review and post.</p>
+          <div class="actions">
+            <a class="button" href="#problem-statement">Problem Statement</a>
+            <a class="quiet-link" href="presentations.html">See Presentation 1</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/headphones.webp" alt="Black headphones with a resale tag and the edge of a phone" width="1254" height="1254" fetchpriority="high">
+          <figcaption>The used-headphones example from Presentation 1.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="homepage-problem" id="problem-statement" aria-labelledby="problem-title">
+      <div class="wrap problem-inner">
+        <h2 id="problem-title">Problem Statement</h2>
+        <div class="problem-copy">
+          <p>Online marketplaces connect sellers with buyers, but creating a listing still takes work. Sellers have to identify the item, research its specifications and resale value, and write an accurate description. When the exact model or value is unclear, sellers may set the wrong price, leave out important details, or decide the effort is more than the sale is worth.</p>
+          <p><strong>Project question.</strong> How can we simplify item identification, pricing, and listing creation while keeping the information accurate and useful?</p>
+          <p><strong>Proposed response.</strong> Resellio uses photos to suggest an identification, comparable market data to support a price, and generative AI to draft a listing the seller can review and edit before posting.</p>
+        </div>
+      </div>
+    </section>
+    <aside class="status-row" aria-label="Project status">
+      <div class="wrap">
+        <strong>Project status</strong>
+        <p>Planning and frontend setup appeared in the project record. The photo-to-identification proof of concept is a proposed milestone.</p>
+      </div>
+    </aside>
+    <div class="wrap home-body">
+      <section aria-labelledby="seller-example">
+        <h2 id="seller-example">Selling a pair of used headphones</h2>
+        <p>A seller may know the brand but still need the exact model, a fair asking price, and a description. Resellio is designed to bring those steps into one workflow.</p>
+        <ol class="flow">
+          <li><strong>Photograph</strong><span>Upload a photo of one item.</span></li>
+          <li><strong>Identify</strong><span>Review the suggested model and correct it if needed.</span></li>
+          <li><strong>Compare</strong><span>Check similar listings and decide what to charge.</span></li>
+          <li><strong>Review and copy</strong><span>Edit the generated draft and post it where you sell.</span></li>
+        </ol>
+      </section>
+      <section class="editorial" aria-labelledby="priority-decision">
+        <h2 id="priority-decision">Why export comes before direct publishing</h2>
+        <div>
+          <p>Team Green’s planning model scored generic copy or export <strong>72</strong> and direct marketplace publishing <strong>8</strong>. A copyable draft gives sellers something they can use while the team investigates marketplace access.</p>
+          <p>Recognition and access to comparable prices still need early testing because the rest of the workflow depends on them.</p>
+          <a class="quiet-link" href="management.html#rice">See the full prioritization and reasoning</a>
+        </div>
+      </section>
+      <section class="site-map" aria-labelledby="site-guide">
+        <div>
+          <h2 id="site-guide">Project record</h2>
+          <p>Follow how Team Green moved from a product idea to a scoped backlog and a plan for its first technical milestone.</p>
+        </div>
+        <ul class="link-list">
+          <li><a href="product.html#full-backlog">Product backlog and seller research</a></li>
+          <li><a href="management.html">Project management and risk</a></li>
+          <li><a href="roadmap.html">Proposed architecture and roadmap</a></li>
+          <li><a href="presentations.html">Presentation 1 slide archive</a></li>
+          <li><a href="reference.html">Team document reference</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Resellio · Team Green · COMP 490</p>
+      <a href="reference.html">Project reference</a>
+    </div>
+  </footer>
+</body>
+</html>

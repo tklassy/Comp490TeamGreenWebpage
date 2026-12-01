@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The first 18-slide project review, preserved in order with contributions credited by role.">
+  <meta name="theme-color" content="#c7dabf">
+  <title>Presentation 1 | Resellio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">Resellio</a>
+      <span class="course-tag">Team Green · COMP 490</span>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="management.html">Management</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="presentations.html" aria-current="page">Presentations</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="reference.html">Reference</a>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Presentation 1</h1>
+        <p>The first 18-slide project review, preserved in order with contributions credited by role.</p>
+      </div>
+    </header>
+    <div class="wrap page-content">
+<p class="archive-note">This archive follows Team Green’s original 18-slide project presentation. Its product plans, architecture proposals, and proof-of-concept status reflect the time of the presentation.</p>
+
+<div class="slide-tools" data-slide-controls hidden aria-label="Presentation navigation">
+  <label>Jump to slide<select aria-label="Jump to slide"></select></label>
+  <button type="button" data-previous>Previous</button>
+  <button type="button" data-next>Next</button>
+  <button type="button" data-all aria-pressed="false">View all slides</button>
+  <output class="tool-count" aria-live="polite"></output>
+</div>
+<article class="slide" id="slide-01" data-slide="1">
+  <h2>Resellio</h2>
+  <p>AI-assisted automated resale tool</p>
+  <p>Team Green · CSUN COMP 490</p>
+</article>
+
+<article class="slide" id="slide-02" data-slide="2">
+  <h2>Meet Team Green</h2>
+  <ul>
+    <li>Risk and RACI Lead</li>
+    <li>User Stories and Backlog Lead</li>
+    <li>Personas and SWOT Lead</li>
+    <li>Technical Roadmap Lead</li>
+  </ul>
+</article>
+
+<article class="slide" id="slide-03" data-slide="3">
+  <h2>What is Resellio?</h2>
+  <p>An AI-assisted resale tool designed to turn item photos into a published marketplace listing.</p>
+  <ul>
+    <li>Identify the item and research comparable prices.</li>
+    <li>Generate the title, description, and price recommendation.</li>
+    <li>Publish the listing, with optional edits and confirmation when needed.</li>
+  </ul>
+  <p>Read the full <a href="index.html#problem-statement">Problem Statement</a> on the homepage.</p>
+</article>
+
+<article class="slide" id="slide-04" data-slide="4">
+  <h2>Why selling an old item takes work</h2>
+  <p>You have old headphones to sell. What model are they, and what should you charge?</p>
+  <ol class="slide-flow">
+    <li>Identify the item.</li>
+    <li>Research its specifications and value.</li>
+    <li>Choose a price.</li>
+    <li>Write the listing.</li>
+  </ol>
+  <p>Resellio aims to automate item research, pricing, listing generation, and publishing.</p>
+</article>
+
+<article class="slide" id="slide-05" data-slide="5">
+  <h2>How Resellio works</h2>
+  <ol class="slide-flow">
+    <li>Photograph the item.</li>
+    <li>Identify it.</li>
+    <li>Organize its details.</li>
+    <li>Find similar items for sale.</li>
+    <li>Recommend a price.</li>
+    <li>Generate the listing.</li>
+    <li>Review or edit the result.</li>
+    <li>Publish or export the listing.</li>
+  </ol>
+  <p>For example, photograph the headphones, confirm the model if identification confidence is low, compare prices, generate the listing, edit it if needed, then publish it.</p>
+</article>
+
+<article class="slide" id="slide-06" data-slide="6">
+  <h2>Intended audience</h2>
+  <p>Resellio serves people selling used or unwanted items online, especially sellers who are unsure of an item’s model, specifications, or resale value. Examples include a student selling a console and someone clearing out a garage.</p>
+  <h3>Planned use of synthetic personas</h3>
+  <p>The team planned to use synthetic personas to explore seller goals and frustrations and refine its user stories. One seller may prioritize getting the best price, while another may want to sell with the least effort.</p>
+</article>
+
+<article class="slide" id="slide-07" data-slide="7">
+  <h2>MVP and technical direction</h2>
+  <h3>MVP</h3>
+  <ul>
+    <li>Upload one or more photos and identify the item.</li>
+    <li>Request confirmation when identification confidence is low.</li>
+    <li>Find similar items and suggest a price.</li>
+    <li>Generate the listing and allow edits before publishing.</li>
+  </ul>
+  <h3>Proposed stack</h3>
+  <ul>
+    <li>Next.js, React, and TypeScript</li>
+    <li>Python and FastAPI with REST and JSON</li>
+    <li>Vision API, PostgreSQL, and image storage</li>
+  </ul>
+  <p>Later work could include bulk scanning, multiple marketplaces, full accounts, analytics, and custom-trained vision.</p>
+</article>
+
+<article class="slide" id="slide-08" data-slide="8">
+  <h2>What can go wrong?</h2>
+  <p>The team highlighted four concerns from its risk index.</p>
+  <dl>
+    <dt>Scope and complexity</dt>
+    <dd>Protect the core MVP.</dd>
+    <dt>Recognition reliability</dt>
+    <dd>Test vision options early.</dd>
+    <dt>Team availability</dt>
+    <dd>Assign work and rebalance it as needed.</dd>
+    <dt>Incorrect identification</dt>
+    <dd>Require review and correction.</dd>
+  </dl>
+  <p>A photo may reveal the brand while hiding the exact model. The seller needs a way to correct it.</p>
+</article>
+
+<article class="slide" id="slide-09" data-slide="9">
+  <h2>How we are organizing the work</h2>
+  <h3>RACI: who is involved?</h3>
+  <p>The team proposed using RACI to divide the larger areas of the project and planned to adjust assignments once implementation began.</p>
+  <h3>Jira: what needs doing?</h3>
+  <p>One example from the product backlog was to let sellers preview, retake, and upload photos, then send those photos to the vision model.</p>
+</article>
+
+<article class="slide" id="slide-10" data-slide="10">
+  <h2>Work so far</h2>
+  <h3>Risk and RACI Lead</h3>
+  <ul>
+    <li>Coordinated the RACI deliverable.</li>
+    <li>Coordinated the risk assessment deliverable.</li>
+    <li>Coordinated setup of GitHub, Jira, and Miro.</li>
+  </ul>
+</article>
+
+<article class="slide" id="slide-11" data-slide="11">
+  <h2>Work so far</h2>
+  <h3>User Stories and Backlog Lead</h3>
+  <ul>
+    <li>Coordinated the user stories deliverable.</li>
+    <li>Coordinated the product backlog deliverable.</li>
+    <li>Reviewed requirements with the team.</li>
+  </ul>
+</article>
+
+<article class="slide" id="slide-12" data-slide="12">
+  <h2>Work so far</h2>
+  <h3>Personas and SWOT Lead</h3>
+  <ul>
+    <li>Coordinated the personas and SWOT deliverables.</li>
+    <li>Contributed to the project proposal.</li>
+    <li>Researched product and technical options.</li>
+  </ul>
+</article>
+
+<article class="slide" id="slide-13" data-slide="13">
+  <h2>Work so far</h2>
+  <h3>Technical Roadmap Lead</h3>
+  <ul>
+    <li>Coordinated the technical roadmap deliverable.</li>
+    <li>Evaluated architecture and technology options.</li>
+    <li>Was coordinating the definition of the first proof-of-concept milestone.</li>
+  </ul>
+</article>
+
+<article class="slide" id="slide-14" data-slide="14">
+  <h2>Work so far</h2>
+  <p>Everyone contributed to planning and product decisions.</p>
+  <p>The team planned to use the product backlog to assign concrete tasks once implementation started. Its proposed RACI model would guide the division of work, with assignments based on team members’ strengths and help across areas as needed.</p>
+</article>
+
+<article class="slide" id="slide-15" data-slide="15">
+  <h2>What our sprint retrospectives taught us</h2>
+  <h3>From the retrospectives</h3>
+  <ul>
+    <li>Sprint 1 showed strong ideas and adaptability.</li>
+    <li>Sprint 2 defined the project and MVP.</li>
+    <li>Sprint 3 surfaced that the team spent too much time planning.</li>
+  </ul>
+  <h3>What the team planned to change</h3>
+  <ul>
+    <li>Break work into smaller tasks with clear deadlines.</li>
+    <li>Use GitHub, Jira, and Miro together.</li>
+    <li>Test the most difficult parts sooner.</li>
+  </ul>
+  <p>The team wanted to start testing ideas before every detail was settled.</p>
+</article>
+
+<article class="slide" id="slide-16" data-slide="16">
+  <h2>Next steps</h2>
+  <p><strong>At the time of this presentation, the proof of concept was still planned.</strong></p>
+  <p>The immediate development goal was to demonstrate this sequence:</p>
+  <ol class="slide-flow">
+    <li>Upload an image.</li>
+    <li>Send it to the backend.</li>
+    <li>Analyze it with vision AI.</li>
+    <li>Return structured product details.</li>
+    <li>Display the result.</li>
+  </ol>
+</article>
+
+<article class="slide" id="slide-17" data-slide="17">
+  <h2>Conclusion</h2>
+  <p>Resellio’s goal was to automate the process from item photos to a published listing. The planned system identifies the item, researches prices, and writes the full listing.</p>
+  <p>Sellers can edit the result and may need to confirm uncertain identifications. The team’s next step was to begin MVP development.</p>
+</article>
+
+<article class="slide" id="slide-18" data-slide="18">
+  <h2>Thank you!</h2>
+  <p>Questions?</p>
+</article>
+<section aria-labelledby="final-preparation">
+  <h2 id="final-preparation">Final presentation preparation</h2>
+  <p>Team Green planned to retain the seller story and give more time to how the project was managed. RICE, the risk register, and the backlog help show which decisions shaped the scope. Each contribution can be explained with a role and work evidence.</p>
+  <p>The plan allocates about 25 minutes of the 30-minute presentation slot to prepared material, with time for questions and an optional proof of concept if it is ready.</p>
+  <p><a href="reference.html#presentation-2-preparation">Read the preparation notes</a></p>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Resellio · Team Green · COMP 490</p>
+      <a href="reference.html">Project reference</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The seller problem, the people we designed for, and the scope of the first usable version.">
+  <meta name="theme-color" content="#c7dabf">
+  <title>Product and MVP | Resellio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html">Resellio</a>
+      <span class="course-tag">Team Green · COMP 490</span>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="product.html" aria-current="page">Product</a>
+      <a href="management.html">Management</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="reference.html">Reference</a>
+    </div>
+  </nav>
+  <main id="main-content">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Product and MVP</h1>
+        <p>The seller problem, the people we designed for, and the scope of the first usable version.</p>
+      </div>
+    </header>
+    <div class="wrap page-content">
+<section aria-labelledby="seller-problem">
+  <h2 id="seller-problem">Problem Statement</h2>
+  <p>Creating a secondhand listing means identifying the item, finding its specifications, comparing prices, and writing a description. Sellers who are unsure of the exact model or resale value can spend more time researching than listing the item.</p>
+  <p>Resellio is Team Green's proposed tool for turning item photos into an editable listing. It uses computer vision to suggest an identification, market comparisons to support a price, and generative AI to draft the title and description. The seller can correct the details and choose what to post.</p>
+  <p><a href="index.html#problem-statement">Read the full Problem Statement</a></p>
+</section>
+
+<section aria-labelledby="audience">
+  <h2 id="audience">Who Resellio is for</h2>
+  <p>The primary audience is occasional online sellers who need help identifying, pricing, or describing an item. Frequent resellers are a secondary audience for features such as saved drafts and bulk scanning.</p>
+
+  <h3>Synthetic personas</h3>
+  <p>These fictional seller profiles come from the project problem statement and backlog. They are hypotheses for testing with real sellers.</p>
+  <dl>
+    <dt><strong>First-time seller</strong></dt>
+    <dd>Several versions of a used console look alike. Show the suggested model, flag uncertain details, and make correction easy before the listing is generated.</dd>
+    <dt><strong>Seller looking for a fair price</strong></dt>
+    <dd>Comparable listings for a cordless drill mix bare tools with kits. Show the condition and included accessories behind the price recommendation. Distinguish asking prices from completed sales when both are available.</dd>
+    <dt><strong>Seller looking for convenience</strong></dt>
+    <dd>A household seller has photographed a stand mixer and wants to finish the listing quickly. Generate an editable draft with a clear option to copy or export it.</dd>
+    <dt><strong>Frequent reseller</strong></dt>
+    <dd>A frequent seller needs to keep photos, details, and prices attached to the right item. Saved drafts, listing history, and bulk scanning are later opportunities.</dd>
+  </dl>
+
+  <h3>Other stakeholders</h3>
+  <dl>
+    <dt><strong>Buyers</strong></dt>
+    <dd>Accurate model, condition, and accessory details help them decide whether to buy.</dd>
+    <dt><strong>Marketplace operators</strong></dt>
+    <dd>Required fields, publishing rules, and approved interfaces determine how a listing can be submitted.</dd>
+    <dt><strong>Team Green and the course instructor</strong></dt>
+    <dd>The backlog, prototype evidence, and test results show how the team selected the scope and what it has demonstrated.</dd>
+  </dl>
+</section>
+
+<section aria-labelledby="seller-journey">
+  <h2 id="seller-journey">A seller's journey</h2>
+  <p>This illustrative walkthrough uses a used game console.</p>
+  <ol>
+    <li>Upload a photo of the console. Resellio suggests the console family and flags the exact model as uncertain.</li>
+    <li>Check the label and correct the model. Confirm details such as the included controller before generating the listing.</li>
+    <li>Review relevant comparisons and the suggested price. If too few listings match, the seller can enter a price and continue.</li>
+    <li>Review and edit the title, description, condition, or price. Copy or export the draft when it is ready to post.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="scope">
+  <h2 id="scope">Scope of the first usable version</h2>
+  <p>The proposed minimum viable product (MVP) covers one item at a time, from photo upload to an editable and exportable listing.</p>
+  <ul>
+    <li>Accept an item photo and organize the suggested identity into fields such as brand, model, category, and condition.</li>
+    <li>Flag uncertainty and let the seller correct identification or condition details.</li>
+    <li>Find comparable items, show the supporting prices, and suggest a price when the data supports it.</li>
+    <li>Generate a title and description from the available details, then allow review, editing, and copy or export.</li>
+  </ul>
+  <p>Accounts, saved drafts, listing history, bulk scanning, and direct publishing are candidates for later delivery. Publishing depends on access to a supported marketplace and its listing rules.</p>
+</section>
+
+<section aria-labelledby="backlog">
+  <h2 id="backlog">Selected backlog stories</h2>
+  <div class="table-scroll">
+    <table>
+      <caption>Examples from the proposed product backlog</caption>
+      <thead><tr><th scope="col">Area</th><th scope="col">Seller story</th><th scope="col">Expected behavior</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Camera and recognition</th><td>As a seller, I want to capture an item quickly so I can start my listing.</td><td>Preview, retake, or upload a photo. Organize the identification into consistent fields.</td></tr>
+        <tr><th scope="row">Market research and pricing</th><td>As a seller, I want to see similar items so I can judge a fair price.</td><td>Show relevant comparisons and the basis for the suggested price or range.</td></tr>
+        <tr><th scope="row">Listing generation</th><td>As a seller, I want a draft so I can finish without writing the listing from scratch.</td><td>Generate the title and description. Mark uncertain details and let the seller edit the draft.</td></tr>
+        <tr><th scope="row">Marketplace export</th><td>As a seller, I want to reuse the draft wherever I choose to sell.</td><td>Let the seller copy or download the listing information.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The broader backlog also covers bulk scanning, direct marketplace publication, account preferences, and listing history. The <a href="management.html">project management page</a> explains how Team Green prioritized that work.</p>
+</section>
+
+<section aria-labelledby="seller-validation">
+  <h2 id="seller-validation">Seller validation plan</h2>
+  <p>Ask a small group of real sellers to bring a used item and create a draft without coaching. Watch whether they spot and correct an uncertain model, understand why a price comparison applies, and finish the draft. Record the fields they rewrite and where they hesitate. Use the results to revise the personas and backlog.</p>
+</section>
+
+<section aria-labelledby="full-backlog">
+  <h2 id="full-backlog">Complete planning backlog</h2>
+  <p>The original planning backlog contains seven epics and 18 stories. The stories and their proposed implementation tasks are preserved here as a record of the initial scope.</p>
+  <details id="epic-1">
+    <summary>Camera and Object Recognition (4 stories)</summary>
+    <h3>1.1 Camera Viewfinder</h3>
+    <p>As a seller, I want to take pictures directly through the application so that I can quickly scan an item.</p>
+    <ul><li>Implement a camera interface with a live viewfinder and capture button.</li><li>Allow users to preview, retake, and upload photographs.</li></ul>
+    <h3>1.2 AI Image Analysis</h3>
+    <p>As a seller, I want the system to analyze multiple photographs so that it can identify the item accurately.</p>
+    <ul><li>Connect the application to a computer vision model through an API.</li><li>Send one or more photographs to the model and retrieve product identification results.</li></ul>
+    <h3>1.3 Product Information Categorization</h3>
+    <p>As a seller, I want the detected product information automatically organized so that it can be used to create a listing.</p>
+    <ul><li>Extract product information such as brand, model, category, color, and specifications.</li><li>Convert the extracted information into a standardized data format.</li></ul>
+    <h3>1.4 Transfer Product Data</h3>
+    <p>As a seller, I want identified product information automatically transferred to the listing system so that I do not have to enter it manually.</p>
+    <ul><li>Create a backend interface to transfer categorized product information.</li><li>Validate the information and pass it to the pricing and listing pipeline.</li></ul>
+  </details>
+  <details id="epic-2">
+    <summary>Bulk Scanning (2 stories)</summary>
+    <h3>2.1 Scan Multiple Items</h3>
+    <p>As a frequent seller, I want to scan several products in one session so that I can create listings more efficiently.</p>
+    <ul><li>Allow users to create separate image groups for multiple items.</li><li>Process each item independently through the recognition pipeline.</li></ul>
+    <h3>2.2 Bulk Processing Queue</h3>
+    <p>As a frequent seller, I want to track multiple items being processed so that I can review them as they become available.</p>
+    <ul><li>Develop a queue for processing multiple products.</li><li>Display processing status and results for each item.</li></ul>
+  </details>
+  <details id="epic-3">
+    <summary>Market Research and Pricing (2 stories)</summary>
+    <h3>3.1 Comparable Product Search</h3>
+    <p>As a seller, I want the system to research similar products so that I can understand their current market value.</p>
+    <ul><li>Integrate an available marketplace API or comparable-sales data source.</li><li>Search for matching products using the identified brand, model, category, and condition.</li></ul>
+    <h3>3.2 Price Recommendation</h3>
+    <p>As a seller, I want a recommended selling price so that I do not have to research pricing manually.</p>
+    <ul><li>Develop a pricing algorithm using comparable market data.</li><li>Generate a recommended price or price range and display supporting comparisons.</li></ul>
+  </details>
+  <details id="epic-4">
+    <summary>Automated Listing Generation (4 stories)</summary>
+    <h3>4.1 Generate Product Listing</h3>
+    <p>As a seller, I want the system to automatically generate a complete listing so that I can avoid writing descriptions manually.</p>
+    <ul><li>Use the product information to generate a title, description, category, and specifications.</li><li>Combine the generated content with the recommended selling price.</li></ul>
+    <h3>4.2 Review Listing</h3>
+    <p>As a seller, I want to preview the listing before publishing so that I can verify its accuracy.</p>
+    <ul><li>Create a listing preview interface containing photographs, title, description, and price.</li><li>Display the extracted information and flag missing or uncertain details.</li></ul>
+    <h3>4.3 Modify Listing</h3>
+    <p>As a seller, I want to edit the generated information so that I can correct mistakes or change the selling price.</p>
+    <ul><li>Make listing fields editable.</li><li>Save changes and update the listing preview.</li></ul>
+    <h3>4.4 Cancel Listing</h3>
+    <p>As a seller, I want to cancel a generated listing so that I am not required to publish unwanted listings.</p>
+    <ul><li>Add a cancel/discard option to the listing interface.</li><li>Require confirmation before permanently discarding an unsaved listing.</li></ul>
+  </details>
+  <details id="epic-5">
+    <summary>Marketplace Integration (2 stories)</summary>
+    <h3>5.1 Publish Listing</h3>
+    <p>As a seller, I want to confirm a completed listing and publish it to a supported marketplace so that I can avoid entering the information again.</p>
+    <ul><li>Integrate an authorized marketplace API for listing creation.</li><li>Submit the approved listing and display publication success or failure.</li></ul>
+    <h3>5.2 Export Listing</h3>
+    <p>As a seller, I want to export my generated listing so that I can use it on marketplaces without supported publishing APIs.</p>
+    <ul><li>Generate an exportable listing containing product details, price, and photographs.</li><li>Provide options to copy or download the listing information.</li></ul>
+  </details>
+  <details id="epic-6">
+    <summary>Account System (2 stories)</summary>
+    <h3>6.1 Account Registration and Login</h3>
+    <p>As a seller, I want to create an account so that my listings and information can be saved securely.</p>
+    <ul><li>Implement account registration, login, and logout using a secure authentication service.</li><li>Create user records and associate saved listings with their owners.</li></ul>
+    <h3>6.2 User Profile</h3>
+    <p>As a seller, I want to manage my account information so that I can personalize my selling experience.</p>
+    <ul><li>Create a basic profile management interface.</li><li>Save user preferences such as preferred marketplace and listing defaults.</li></ul>
+  </details>
+  <details id="epic-7">
+    <summary>Listing Management (2 stories)</summary>
+    <h3>7.1 Save Draft Listings</h3>
+    <p>As a seller, I want to save unfinished listings so that I can return to them later.</p>
+    <ul><li>Store draft listings and their associated product information in a database.</li><li>Allow users to reopen and continue editing saved drafts.</li></ul>
+    <h3>7.2 Listing History</h3>
+    <p>As a seller, I want to view previously generated listings so that I can track what I have created.</p>
+    <ul><li>Create a dashboard displaying saved, exported, and published listings.</li><li>Implement filtering and viewing of individual listing details.</li></ul>
+  </details>
+</section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Resellio · Team Green · COMP 490</p>
+      <a href="reference.html">Project reference</a>
+    </div>
+  </footer>
+</body>
+</html>
