@@ -1,3 +1,7 @@
+Live Site: https://tklassy.github.io/Comp490TeamGreenWebpage/
+
+Girthub Repo: https://github.com/tklassy/Comp490TeamGreenWebpage
+
 # Comp490TeamGreenWebpage
 
 Static project website for Resellio, a Team Green COMP 490 project. The app source lives in the separate Comp490TeamGreen repository.
