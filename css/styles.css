@@ -109,6 +109,28 @@ figure { margin: 0; }
 .page-content > section + section, .page-content > div > section + section { border-top: 1px solid var(--line); }
 .page-content p { max-width: 77ch; }
 .page-content section + section > h2 { margin-top: 2rem; }
+.management-browser { display: grid; grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr); align-items: start; gap: clamp(1.15rem, 3vw, 2.3rem); }
+.page-content > .management-browser > .management-sidebar { margin-top: 0; }
+.management-sidebar { position: sticky; top: 1.25rem; min-width: 0; }
+.management-nav { max-height: calc(100vh - 2.5rem); overflow-y: auto; scrollbar-width: thin; background: var(--wash); border: 1px solid var(--line); border-radius: var(--radius); padding: .65rem; }
+.management-group { margin: .45rem .53rem .3rem; font-size: .89rem; font-weight: 700; color: var(--deep); }
+.management-nav ul { margin: 0; list-style: none; padding: 0; }
+.management-nav ul + .management-group { margin-top: .85rem; padding-top: .65rem; border-top: 1px solid var(--line); }
+.management-nav li { padding: 0; margin: .12rem 0; }
+.management-nav a { display: block; padding: .37rem .53rem; border: 1px solid transparent; border-radius: .55rem; font-size: .92rem; line-height: 1.4; color: var(--deep); text-decoration: none; }
+.management-nav a:hover { background: var(--surface); border-color: var(--line); }
+.management-nav a:focus-visible { outline-offset: -2px; }
+.management-nav a[aria-current="location"] { background: var(--sage); border-color: #a8c0a2; font-weight: 700; }
+.management-select { display: none; }
+.management-article { min-width: 0; scroll-margin-top: .5rem; }
+.management-article-head { border-bottom: 1px solid var(--line); padding-bottom: .9rem; margin-bottom: 1.3rem; }
+.management-article-head h2 { color: var(--deep); margin: .1rem 0 .25rem; }
+.management-article-head > :last-child { margin-bottom: 0; }
+.management-context { color: var(--muted); margin: 0 0 .24rem; font-size: .88rem; font-weight: 700; }
+.management-document > :first-child { margin-top: 0; }
+.management-document p, .management-document li, .management-document td, .management-document tbody th { white-space: pre-wrap; }
+.management-document th:first-child { min-width: 6rem; }
+.management-document pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .tldr, .callout { background: var(--wash); border-inline-start: 3px solid #7fa474; border-radius: .7rem; padding: .9rem 1.15rem; }
 .table-wrap, .table-scroll { overflow-x: auto; margin-block: 1.1rem 1.5rem; max-width: 100%; border-radius: .85rem; }
 table { width: 100%; border-collapse: separate; border-spacing: 0; margin-block: .95rem 1.45rem; font-size: .96rem; border: 1px solid var(--line); border-radius: .85rem; overflow: hidden; background: var(--surface); }
@@ -159,12 +181,19 @@ details p, details ul, details ol { margin-block: .7rem 1rem; }
   .flow li:nth-child(n+3) { border-top: 1px solid var(--line); }
   .site-nav a { padding-inline: .59rem; }
   .page-head { padding-block: 1.7rem 2rem; }
+  .management-browser { display: block; }
+  .management-sidebar { top: 0; z-index: 2; padding: .55rem 0 .75rem; margin-bottom: .5rem; background: var(--paper); }
+  .management-article { scroll-margin-top: 5.5rem; }
+  .management-nav { display: none; }
+  .management-select { display: block; font-weight: 650; }
+  .management-select select { display: block; max-width: 100%; width: 100%; min-height: 2.75rem; margin-top: .3rem; padding: .35rem .6rem; background: var(--surface); border: 1px solid #829b7f; border-radius: .7rem; color: var(--ink); }
 }
 
 @media print {
   html, body { background: white; color: black; font-size: 11pt; }
   body { width: 100%; padding: 0; border: 0; box-shadow: none; margin: 0; }
-  .masthead, .site-nav, .site-footer, .skip, .archive-tools, .slide-tools { display: none !important; }
+  .masthead, .site-nav, .site-footer, .skip, .archive-tools, .slide-tools, .management-sidebar { display: none !important; }
+  .management-browser { display: block; }
   .wrap { width: 100%; max-width: none; }
   .page-head { background: transparent; padding: 0; border: 0; }
   .page-head h1 { font-size: 24pt; }

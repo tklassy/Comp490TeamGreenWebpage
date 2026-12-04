@@ -64,14 +64,16 @@
 
 <section aria-labelledby="proof-of-concept">
   <h2 id="proof-of-concept">First proof of concept</h2>
-  <p>The first technical milestone is a working path from one real item photo to structured product information displayed on screen. The repository shows the frontend starter, and the project review describes the proof of concept as planned.</p>
+  <p>The first planned milestone was to turn one item photo into structured details in the browser.</p>
   <ol>
     <li>Upload a photo through a basic web page.</li>
     <li>Receive it at the backend and send it to the vision service.</li>
     <li>Validate the returned identity fields against an agreed JSON format.</li>
     <li>Display the product category, brand, and suggested model. Call attention to fields that need review.</li>
   </ol>
-  <p>Completion evidence would be a repeatable run that connects each of these steps and shows what the interface does when identification is uncertain or the service fails.</p>
+  <h3>Current prototype</h3>
+  <p>The separate local prototype accepts up to five photos of one item and supports optional AI identification, manual entry, and a prepared offline sample. Sellers can review item details, edit the price and draft, and save a simulated post. The browser uses HTML, CSS, and JavaScript. A local Python server connects to SQLite for accounts and listings.</p>
+  <p>Next, test identification and pricing against items with known models and comparable sales.</p>
   <h3>Illustrative analysis response</h3>
   <p>This sample shows the shape of a response for a used console. It uses invented values for illustration.</p>
   <pre><code>{

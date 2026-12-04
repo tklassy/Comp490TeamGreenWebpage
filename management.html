@@ -8,6 +8,8 @@
   <title>Project Management | Resellio</title>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/scripts.js" defer></script>
+  <script src="js/project-doc.js" defer></script>
+  <script src="js/management.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main-content">Skip to content</a>
@@ -32,10 +34,27 @@
     <header class="page-head">
       <div class="wrap">
         <h1>Project Management</h1>
-        <p>How sprint planning, priorities, ownership, and risk shaped the Resellio backlog.</p>
+        <p>Browse Team Green’s project records, from scope and sprint decisions to risks and course exercises.</p>
       </div>
     </header>
     <div class="wrap page-content">
+      <div class="management-browser" data-management-browser hidden>
+        <aside class="management-sidebar">
+          <nav class="management-nav" aria-label="Management documents" data-management-nav></nav>
+          <label class="management-select">Management documents
+            <select data-management-select></select>
+          </label>
+        </aside>
+        <article class="management-article" aria-labelledby="management-document-title">
+          <header class="management-article-head">
+            <p class="management-context" data-management-context></p>
+            <h2 id="management-document-title" data-management-title tabindex="-1"></h2>
+            <p data-management-summary hidden></p>
+          </header>
+          <div class="management-document" data-management-content></div>
+        </article>
+      </div>
+      <div data-management-fallback>
 <section id="delivery">
   <h2>How Team Green organized the work</h2>
   <p>The team used weekly meetings, shared notes, status reports, and retrospectives to turn a broad idea into a project that could be built in stages. Miro supported brainstorming, Jira tracked sprint work, and GitHub held source code. The planning documents group work into product epics, with stories and tasks that can be reassigned as the team learns more.</p>
@@ -129,6 +148,7 @@
     </table>
   </div>
 </section>
+      </div>
     </div>
   </main>
   <footer class="site-footer">
