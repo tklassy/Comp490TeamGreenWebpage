@@ -1,10 +1,54 @@
-// Redacted archive of the Team Green COMP 490 project document. Native tables and text are preserved as structured data.
 window.RESELLIO_PROJECT_DOC = {
   "tabs": [
     {
+      "id": "problem-statement",
+      "title": "Problem Statement",
+      "group": "Project Overview",
+      "date": "September 17, 2026",
+      "summary": "Two versions of the situation, complication, question, and answer.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Team Exercise - Problem Statement"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Problem statement framework"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Situation - Complication - Question - Answer"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Online marketplaces make it easy for individuals to sell used or unwanted items to a large audience. However, creating a quality listing still requires the seller to identify the item, research its specifications, determine an appropriate market price, and write an accurate listing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "This process can be time-consuming and inconsistent, especially when sellers do not know the exact product model, specifications, or current resale value. Sellers may underprice or overprice items, create incomplete listings, or decide that the effort required to research and list an item is not worth the potential return. Because of this, many don’t even continue the idea of selling."
+        },
+        {
+          "kind": "paragraph",
+          "text": "How can we simplify and automate the process of identifying, pricing, and creating online resale listings while still providing users with accurate and useful product information?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "We propose an AI-powered resale listing pipeline that uses computer vision to analyze photographs of an item, identify the product and its relevant attributes, retrieve comparable market data, recommend a selling price, and automatically generate a marketplace-ready listing for the user to review and publish."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Quick SCQA Statement:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Online marketplaces provide individuals with convenient access to potential buyers, but creating an effective listing still requires several manual steps, including product identification, research, pricing, and description writing. These steps can be time-consuming and difficult for sellers who lack detailed product knowledge or experience determining resale value. How can the selling process be simplified while still producing accurate and competitive listings? Team Green proposes an AI-powered resale pipeline that uses computer vision, market data, and generative AI to identify an item from photographs, estimate an appropriate selling price, and automatically create a complete marketplace-ready listing."
+        }
+      ]
+    },
+    {
       "id": "project-deliverables",
       "title": "Project Deliverables",
-      "group": "Project management",
+      "group": "Project Management",
       "date": "Fall 2026",
       "summary": "Original checklist for class reports, presentations, project tools, and early prototype work.",
       "blocks": [
@@ -45,9 +89,1919 @@ window.RESELLIO_PROJECT_DOC = {
       ]
     },
     {
+      "id": "presentation-2-preparation",
+      "title": "Presentation 2 Preparation",
+      "group": "Project Management",
+      "date": "Fall 2026",
+      "summary": "Early checklist and outline for Presentation 2. See Presentations for the later final talk plan.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Presentation 2 Preparation"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Identify what we need to do for presentation"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Show the fictional seller profiles, using a screenshot or a static HTML display if helpful."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gather screenshots of work that is available to demonstrate."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Rehearse within the assigned time."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Update jira with:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Record completed work with accurate dates."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Schedule next-term work in weekly increments."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Track presentation and prototype preparation."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Proof of concept"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Implementation details were still open when these notes were written."
+        },
+        {
+          "kind": "heading",
+          "text": "Basic Outline",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Title and introductions"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "What Resellio is",
+            "Problem statement",
+            "Intended audience and synthetic seller profiles",
+            "Minimum viable product (MVP)",
+            "Proof of concept (POC)",
+            "RACI roles and supporting screenshot",
+            "Risk assessment and supporting screenshot",
+            "Jira walkthrough and supporting screenshot",
+            "Architecture overview and component flowchart",
+            "Conclusion and questions"
+          ],
+          "ordered": true
+        }
+      ]
+    },
+    {
+      "id": "group-swot",
+      "title": "Group SWOT",
+      "group": "Project Management",
+      "date": "Fall 2026",
+      "summary": "Team-level observations about technical strengths, skill coverage, scope, and availability.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Strengths",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Coding experience, adaptability, and the ability to learn new tools quickly."
+        },
+        {
+          "kind": "heading",
+          "text": "Weaknesses",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Limited depth in AI expertise and a risk that the project scope could grow too quickly."
+        },
+        {
+          "kind": "heading",
+          "text": "Opportunities",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Develop a portfolio, build a professional network, and apply lessons from other workflows."
+        },
+        {
+          "kind": "heading",
+          "text": "Threats",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Scheduling conflicts and uncertainty about entry-level work."
+        },
+        {
+          "kind": "heading",
+          "text": "Brainstorming method",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "The team proposed using Miro to organize ideas visually."
+        }
+      ]
+    },
+    {
+      "id": "rice-prioritization",
+      "title": "RICE Prioritization",
+      "group": "Project Management",
+      "date": "Fall 2026",
+      "summary": "Estimated reach, impact, confidence, and effort for 11 proposed features.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "RICE Prioritization Method",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Purpose",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "Resellio aims to help sellers turn item photographs into marketplace listings using computer vision, comparable-market research, pricing recommendations, and generative AI."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We will use RICE to compare planned features, protect the core MVP, and decide where to focus limited development time."
+        },
+        {
+          "kind": "heading",
+          "text": "RICE Method",
+          "level": 4
+        },
+        {
+          "kind": "heading",
+          "text": "RICE Score = (Reach × Impact × Confidence) ÷ Effort",
+          "level": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Factor",
+              "Definition",
+              "Measurement"
+            ],
+            [
+              "Reach",
+              "Number of users expected to benefit during the selected period.",
+              "Users per month"
+            ],
+            [
+              "Impact",
+              "Expected benefit to each affected user.",
+              "3 = massive, 2 = high, 1 = medium, 0.5 = low, 0.25 = minimal"
+            ],
+            [
+              "Confidence",
+              "Confidence in the reach, impact, and effort estimates.",
+              "Percentage entered as a decimal"
+            ],
+            [
+              "Effort",
+              "Combined work needed to implement, integrate, and test the feature.",
+              "Person-weeks"
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "A person-week represents one person’s full-time work for one week. For our student team, elapsed calendar time will depend on actual availability."
+        },
+        {
+          "kind": "heading",
+          "text": "Planning Assumptions",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "These scores are estimates, not measured customer results or completed development work."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "We assume an illustrative group of 100 active sellers per month to make reach estimates comparable.",
+            "Core workflow features are expected to serve most sellers.",
+            "Bulk scanning and direct publishing are expected to serve smaller groups.",
+            "Confidence is lower where recognition quality, external data access, or marketplace integration remains uncertain.",
+            "Effort represents incremental work on each feature, assuming its prerequisites exist. Shared setup work should be estimated separately."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "Proposed RICE Scores",
+          "level": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Rank",
+              "Feature",
+              "Reach",
+              "Impact",
+              "Confidence",
+              "Effort",
+              "RICE Score"
+            ],
+            [
+              "1",
+              "Single-item photo upload",
+              "100",
+              "3",
+              "90%",
+              "2",
+              "135.0"
+            ],
+            [
+              "2",
+              "Listing review, editing, and uncertainty confirmation",
+              "100",
+              "2",
+              "90%",
+              "2",
+              "90.0"
+            ],
+            [
+              "3",
+              "Generic listing export/copy",
+              "80",
+              "2",
+              "90%",
+              "2",
+              "72.0"
+            ],
+            [
+              "4",
+              "AI listing generation",
+              "100",
+              "3",
+              "70%",
+              "3",
+              "70.0"
+            ],
+            [
+              "5",
+              "Product recognition and structured data",
+              "100",
+              "3",
+              "60%",
+              "4",
+              "45.0"
+            ],
+            [
+              "6",
+              "Comparable-product search",
+              "100",
+              "3",
+              "50%",
+              "4",
+              "37.5"
+            ],
+            [
+              "7",
+              "Market-based price recommendation",
+              "100",
+              "2",
+              "70%",
+              "4",
+              "35.0"
+            ],
+            [
+              "8",
+              "Multiple photographs per item",
+              "60",
+              "2",
+              "70%",
+              "3",
+              "28.0"
+            ],
+            [
+              "9",
+              "Accounts, saved drafts, and listing history",
+              "60",
+              "2",
+              "70%",
+              "5",
+              "16.8"
+            ],
+            [
+              "10",
+              "Direct publishing to one marketplace",
+              "60",
+              "2",
+              "40%",
+              "6",
+              "8.0"
+            ],
+            [
+              "11",
+              "Bulk scanning and processing queue",
+              "25",
+              "2",
+              "50%",
+              "5",
+              "5.0"
+            ]
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Example calculation — AI listing generation",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "(100 × 3 × 0.70) ÷ 3 = 70.0"
+        },
+        {
+          "kind": "heading",
+          "text": "Reasoning Behind the Estimates",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "Photo upload enables the entire workflow and has relatively clear implementation requirements."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Review and editing help sellers correct inaccurate identification or generated content. Confirmation should address uncertain or missing details, while editing remains available to users."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Generic export provides a usable output before direct marketplace publishing is available."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Listing generation delivers a major part of the product’s value by reducing writing effort. Its reliability depends on accurate product information and controls against invented details."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Recognition and structured data are essential prerequisites. Their lower confidence reflects uncertainty about identifying exact models and returning consistent information."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Comparable search and pricing provide market evidence for recommendations. Access to suitable data and matching genuinely comparable products require early investigation."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Multiple photographs may improve recognition, particularly when labels or model numbers are not visible in the first image. Its priority should increase if testing shows single-image recognition is inadequate."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Accounts and history support repeat use but do not need to block the first technical proof of concept."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Direct publishing and bulk scanning add convenience but introduce integration complexity or serve a smaller initial audience."
+        },
+        {
+          "kind": "heading",
+          "text": "Recommended Development Sequence",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "RICE rank does not automatically determine implementation order. Dependencies and technical risks also affect sequencing."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Establish the foundation: repository, development environment, frontend/backend connection, and photo upload.",
+            "Prove recognition: return validated product data and let users correct uncertain results.",
+            "Prove market-data access: investigate comparable sources early, then implement search and pricing.",
+            "Complete the core workflow: generate listings, support review/editing, and provide generic export.",
+            "Expand based on evidence: add multiple images, persistence, direct publishing, and bulk processing as justified."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "Although recognition and comparable search score below some simpler features, they should be tested early because the product depends on their feasibility."
+        },
+        {
+          "kind": "heading",
+          "text": "Review Process",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "At each sprint-planning meeting, Team Green should:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Replace assumptions with prototype results, user feedback, and actual development effort.",
+            "Recalculate scores when scope or external-service access changes.",
+            "Split large feature groups into smaller user stories before sprint commitment.",
+            "Record why dependencies, security requirements, or risk reduction justify working outside the numerical ranking."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "RICE will provide a consistent basis for discussion while the team retains responsibility for the final priorities."
+        }
+      ]
+    },
+    {
+      "id": "raci-matrix-proposals",
+      "title": "RACI Matrix Proposals",
+      "group": "Project Management",
+      "date": "October 8, 2026",
+      "summary": "Three approaches the team considered for assigning work.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "RACI Matrix Exercise"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Identify two potential ways to set up a RACI chart."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Good evening, Our group came up with three potential methods to set up a RACI chart."
+        },
+        {
+          "kind": "paragraph",
+          "text": "One method is using SWOT to determine strengths and assign tasks using that info."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The second method having the spring lead assumes command and assigning tasks via third party tools, such as jira."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The third method is self assigning via third party tools such as jira."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Our final decision is on the next doc."
+        }
+      ]
+    },
+    {
+      "id": "raci-matrix",
+      "title": "RACI Matrix",
+      "group": "Project Management",
+      "date": "October 22, 2026",
+      "summary": "Proposed epic-level assignments with anonymous participant labels.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Matrix Method Reasoning"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Team Green will organize its RACI matrix around the major epics in the product backlog. Each epic represents a substantial functional area of the AI-powered selling pipeline and therefore provides a logical level at which to assign long-term responsibility and accountability."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We selected an epic-based RACI rather than organizing responsibilities around individual stories or tasks because epics should remain relatively stable throughout the two-semester project. Individual stories and tasks will change as the product develops and as the team progresses through different sprints. Jira will be used to assign those smaller pieces of work, while the RACI matrix will define the team's broader and longer-term ownership."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The approach also connects directly to Team Green's SWOT analysis. The team identified scope creep as a weakness, so assigning one accountable owner to each epic provides a clear person responsible for protecting the requirements and scope of that workstream. The team also identified having only one member with significant AI/ML experience as a weakness. Rather than assigning all AI work exclusively to that person, the RACI can pair the AI specialist with other responsible developers so that knowledge is transferred across the team."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Because the product consists of several connected systems, the RACI also helps manage dependencies."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Epic ownership encourages broader software-engineering experience."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Each epic has a defined owner, but the Consulted roles ensure that information is passed correctly between connected areas."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Stories and tasks are too granular for long-term RACI ownership."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If the RACI were based on individual tasks, Team Green would need to continuously rebuild the matrix."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Proposed Team Green RACI Matrix"
+        },
+        {
+          "kind": "paragraph",
+          "text": "This is an example distribution that will be continually adjusted based on each team's ongoing performance."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Epic",
+              "Member 1",
+              "Member 2",
+              "Member 3",
+              "Member 4"
+            ],
+            [
+              "Camera & Object Recognition",
+              "R",
+              "C",
+              "A",
+              "I"
+            ],
+            [
+              "Bulk Scanning",
+              "C",
+              "A",
+              "R",
+              "I"
+            ],
+            [
+              "Market Research & Pricing",
+              "C",
+              "I",
+              "R",
+              "A"
+            ],
+            [
+              "Automated Listing Generation",
+              "A",
+              "R",
+              "C",
+              "I"
+            ],
+            [
+              "Marketplace Integration",
+              "R",
+              "C",
+              "I",
+              "A"
+            ],
+            [
+              "Account System",
+              "A",
+              "R",
+              "I",
+              "C"
+            ],
+            [
+              "Listing Management",
+              "C",
+              "R",
+              "A",
+              "I"
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "RACI Role Definitions Recap"
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Role",
+              "Meaning",
+              "Team Green Application"
+            ],
+            [
+              "R — Responsible",
+              "Performs or coordinates the work.",
+              "Actively develops, tests, researches, or implements the epic."
+            ],
+            [
+              "A — Accountable",
+              "Ultimately owns the result.",
+              "Ensures the epic satisfies requirements, acceptance criteria, and scope."
+            ],
+            [
+              "C — Consulted",
+              "Provides input before decisions are made.",
+              "Provides technical expertise or information because another epic depends on the work."
+            ],
+            [
+              "I — Informed",
+              "Receives updates about progress and decisions.",
+              "Needs awareness of the epic but does not participate in every decision."
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Notes:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "The most important distinction is between Responsible and Accountable. The Responsible member performs the work, while the Accountable member owns the final result. Accountability does not mean that person must personally complete every task."
+        }
+      ]
+    },
+    {
+      "id": "risk-matrix",
+      "title": "RCI Potential Risks / Risk Matrix",
+      "group": "Project Management",
+      "date": "October 13, 2026",
+      "summary": "Ten planning risks in cause, risk, and impact format with proposed responses.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "RCI Potential Risks"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Come up with 10 potential risks regarding the project."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Computer vision may fall short",
+            "Unexpected API charges",
+            "Incorrect item identification and buyer confidence",
+            "Information security",
+            "Managing availability and workloads",
+            "Single point of failure",
+            "Underestimating amount of work required",
+            "Marketability / not enough of a differentiator between other products",
+            "Data or source-code loss",
+            "Underestimating monetary costs"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Rewrite risks in CRI (Cause Risk Impact ) format."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Due to inexperience with camera vision, our intended camera vision may not function properly. Which will result in delays due to requiring additional training.",
+            "Due to billing misconfiguration, API cost overrun may happen, which will result in exceeding API budget.",
+            "Due to Camera vision not recognizing an item, an object might be misrepresented. Which will result in lowered confidence.",
+            "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, which will result in security incidents, loss of trust, or potential compliance concerns.",
+            "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, which will result in security incidents, loss of trust, or potential compliance concerns.",
+            "Due to critical knowledge or responsibilities being concentrated with one team member, a single point of failure may occur, which will result in delays if that member becomes unavailable.",
+            "Due to underestimating the complexity and amount of work required, the team may not complete planned features on schedule, which will result in scope reduction, missed deadlines, or reduced product quality.",
+            "Due to existing products we can try fixing the flaws they are not focusing on which will result in a better product.",
+            "Due to repository misconfiguration, accidental deletion, or poor version-control practices, project data or source code may be lost, which will result in rework, delays, or loss of development progress.",
+            "Due to underestimating infrastructure, API, cloud, hosting, or software costs, total project expenses may exceed expectations, which will result in budget limitations or the need to reduce planned functionality."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Risk Matrix"
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "#",
+              "Risk",
+              "Probability",
+              "Impact",
+              "Risk Score",
+              "Priority",
+              "Proposed Mitigation"
+            ],
+            [
+              "1",
+              "Due to inexperience with computer vision, the intended camera vision system may not function properly, resulting in development delays and additional training requirements.",
+              "0.65",
+              "0.85",
+              "0.55",
+              "High",
+              "Begin computer-vision testing early, create a proof of concept, research multiple models/APIs, identify an alternate recognition method."
+            ],
+            [
+              "2",
+              "Due to billing misconfiguration, API cost overruns may occur, resulting in exceeding the API budget.",
+              "0.35",
+              "0.7",
+              "0.25",
+              "Medium",
+              "Ensure we configure API spending limits, usage alerts, quotas, and development/test limits before production use."
+            ],
+            [
+              "3",
+              "Due to computer vision incorrectly recognizing an item, an object may be misrepresented, resulting in reduced customer confidence and inaccurate listings.",
+              "0.6",
+              "0.8",
+              "0.48",
+              "High",
+              "Display confidence scores, allow users to review/edit identified information, and require confirmation before publishing a listing."
+            ],
+            [
+              "4",
+              "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, resulting in security incidents, loss of trust, or compliance concerns.",
+              "0.3",
+              "0.9",
+              "0.27",
+              "Medium",
+              "Use secure authentication methods, proper encryption, least-privilege permissions, secure API-key storage, dependency updates, and security testing."
+            ],
+            [
+              "5",
+              "Due to limited team availability and competing responsibilities, manpower resources may not be allocated effectively, resulting in missed deadlines or incomplete project work.",
+              "0.65",
+              "0.75",
+              "0.49",
+              "High",
+              "Use sprint planning, Jira assignments, regular meetings, workload balancing, and early communication when deadlines may be missed."
+            ],
+            [
+              "6",
+              "Due to critical knowledge or responsibilities being concentrated with one team member, a single point of failure may occur, resulting in delays if that member becomes unavailable.",
+              "0.5",
+              "0.8",
+              "0.4",
+              "Medium",
+              "Cross-train team members, document important systems, use code reviews, and ensure at least two members understand each critical component."
+            ],
+            [
+              "7",
+              "Due to underestimating the complexity and amount of work required, the team may not complete planned features on schedule, resulting in scope reduction, missed deadlines, or reduced product quality.",
+              "0.75",
+              "0.85",
+              "0.64",
+              "High",
+              "Maintain a clearly defined MVP, estimate work during sprint planning, prioritize core features, and move nonessential features to the future backlog."
+            ],
+            [
+              "8",
+              "Due to existing competing products, Team Green's product may not provide enough differentiation, resulting in reduced marketability or user interest.",
+              "0.55",
+              "0.65",
+              "0.36",
+              "Medium",
+              "Analyze competing products, identify weaknesses or missing features, and focus the product on areas where competitors provide a poor or incomplete experience."
+            ],
+            [
+              "9",
+              "Due to repository misconfiguration, accidental deletion, or poor version-control practices, project data or source code may be lost, resulting in rework, delays, or loss of development progress.",
+              "0.25",
+              "0.85",
+              "0.21",
+              "Low",
+              "Use GitHub with protected branches, pull requests, regular commits, backups, access controls, and documented repository procedures."
+            ],
+            [
+              "10",
+              "Due to underestimating infrastructure, API, cloud, hosting, or software costs, total project expenses may exceed expectations, resulting in budget limitations or reduced functionality.",
+              "0.45",
+              "0.6",
+              "0.27",
+              "Medium",
+              "Estimate expected costs early, prioritize identifying free/student tiers, monitor usage, establish a project budget, and identify lower-cost alternatives."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sprint-1-retro",
+      "title": "Sprint 1 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "September 17, 2026",
+      "summary": "Retrospective from the product selection and team formation phase.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Team Exercise - Sprint 1 Retrospective"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Strengths are coding, adaptability, ambition."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Learning goals implement new ideas we've not done, such as computer vision and automated workflows."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tools and processes we used were generative AI chatbots and our personal knowledge bases."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Final project proposal:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Automated Selling Pipeline using computer vision + gen AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Potential ones:\nSmart Parking System - Shoebox"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ecommerce system"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Team performance observations:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Strong ideas, eager to learn, eager to start on the actual work vs planning."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Start: Incorporate more tools (miro , jira, etc), give due outs, throw out more ideas. start using git hub"
+        },
+        {
+          "kind": "heading",
+          "text": "Stop: Failing to backbrief, thinking too small",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Continue: Weekly meetings, friday weekly reports, shared documents",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "id": "sprint-2-retro",
+      "title": "Sprint 2 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "October 1, 2026",
+      "summary": "The team recorded the project selection and the start of MVP planning.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Week 2 Retro"
+        },
+        {
+          "kind": "heading",
+          "text": "Progress",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We selected our final project: an automated selling pipeline using computer vision and generative AI. We also began defining the MVP and main features."
+        },
+        {
+          "kind": "heading",
+          "text": "Start",
+          "level": 3
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Use Jira and GitHub.",
+            "Assign tasks and due dates.",
+            "Start testing computer vision and AI tools.",
+            "Begin small prototypes."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "Stop",
+          "level": 3
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Delaying development.",
+            "Leaving responsibilities unclear.",
+            "Adding features before the MVP is defined."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "Continue",
+          "level": 3
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Weekly meetings.",
+            "Friday reports.",
+            "Shared documents.",
+            "Team feedback and communication."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "Overall",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sprint 2 helped us move from brainstorming toward a defined project. Our next step is to finalize the tech stack and begin development."
+        }
+      ]
+    },
+    {
+      "id": "week-3-retro",
+      "title": "Week 3 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "October 20, 2026",
+      "summary": "Historical reflection on forming the team, clarifying roles, and starting a prototype.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "We believe we are in the forming stage."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Here some reasons we are in the forming stage:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Haven't defined specific roles, delegation has not been required yet."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Main work has not started/identified."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We believe the thing missing to get us to the next stage is our main workload is still undefined."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should start the process of getting our MVP up and running."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
+        }
+      ]
+    },
+    {
+      "id": "sprint-4-retro",
+      "title": "Sprint 4 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "October 19–30, 2026",
+      "summary": "Historical reflection on beginning the MVP, acting on feedback, and deciding incrementally.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Start",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should start the process of getting our MVP up and running."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Action our feedback"
+        },
+        {
+          "kind": "heading",
+          "text": "Stop",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
+        },
+        {
+          "kind": "heading",
+          "text": "Continue",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
+        }
+      ]
+    },
+    {
+      "id": "sprint-5-retro",
+      "title": "Sprint 5 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "November 2–13, 2026",
+      "summary": "Historical reflections and proposed next steps during Sprint 5.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Start",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should start the process of getting our MVP up and running."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Action our feedback"
+        },
+        {
+          "kind": "heading",
+          "text": "Stop",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
+        },
+        {
+          "kind": "heading",
+          "text": "Continue",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue doing retrospectives to identify improvements/weaknesses."
+        }
+      ]
+    },
+    {
+      "id": "sprint-6-retro",
+      "title": "Sprint 6 Retro",
+      "group": "Sprint Retrospectives",
+      "date": "November 16–27, 2026",
+      "summary": "Historical reflections recorded for Sprint 6, including the need to start the MVP and continue team routines.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Start",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should start the process of getting our MVP up and running."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Action our feedback"
+        },
+        {
+          "kind": "heading",
+          "text": "Stop",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
+        },
+        {
+          "kind": "heading",
+          "text": "Continue",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We should continue doing retrospectives to identify improvements/weaknesses."
+        }
+      ]
+    },
+    {
+      "id": "presentation-retrospective",
+      "title": "Presentation Retrospective",
+      "group": "Sprint Retrospectives",
+      "date": "Fall 2026",
+      "summary": "Team feedback after Presentation 1, including the business and technical balance and rehearsal needs.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "What the team observed",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "The team estimated Presentation 1 was 70% business and 30% technical."
+        },
+        {
+          "kind": "heading",
+          "text": "Ideas for the final presentation",
+          "level": 3
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open with a stronger hook.",
+            "Explain the implementation plan and business case more clearly.",
+            "Prepare together and run at least one full rehearsal.",
+            "Apply the lessons from public-speaking class.",
+            "Show the synthetic personas as ideal customer profiles for discussion.",
+            "Keep the key information on the slides and switch away only when the evidence requires it."
+          ],
+          "ordered": false
+        }
+      ]
+    },
+    {
+      "id": "final-project-proposals",
+      "title": "Final Project Proposals",
+      "group": "Product Management",
+      "date": "September 10, 2026",
+      "summary": "Early product ideas considered before selecting the resale workflow.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Team Exercise - Final Project Proposal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Final Project Proposal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Main Ideas to Implement"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Computer Vision"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Physical Items"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Final Ideas:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Selling Pipeline using computer vision + gen AI",
+            "Ecommerce system",
+            "Android Barcode Scanner",
+            "Smart Parking System - Shoebox"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Other class project ideas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Selling pipeline AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lunar rover"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Chatbot for therapy AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Grocery store AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Medical diagnose AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Pool table game improvement AI"
+        }
+      ]
+    },
+    {
+      "id": "elevator-pitch",
+      "title": "Elevator Pitch",
+      "group": "Product Management",
+      "date": "October 1, 2026",
+      "summary": "Early pitch for the intended seller workflow.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Pitch",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Resellio is a proposed tool that helps a seller turn a product photo into a listing. The planned workflow identifies the brand, model, and relevant specifications, searches for comparable items, suggests a price where the evidence supports it, and generates a title and description for the seller to review. The goal is to reduce the time sellers spend identifying, researching, pricing, and describing items."
+        }
+      ]
+    },
+    {
+      "id": "project-stories-and-personas",
+      "title": "Project Stories and Personas",
+      "group": "Product Management",
+      "date": "September 10, 2026",
+      "summary": "Early brainstorming draft. The later personas and MVP backlog revise these scenarios and expectations.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Team Exercise - Final Project Proposal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Project: Selling pipeline using computer vision + Gen AI"
+        },
+        {
+          "kind": "paragraph",
+          "text": "For one of your projects"
+        },
+        {
+          "kind": "paragraph",
+          "text": "User Personas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Define 2-3 Epics"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Choose one epic and write draft user stories"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Focus on quality(INVEST)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Define acceptance Criterial"
+        },
+        {
+          "kind": "paragraph",
+          "text": "User Personas:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A price-focused seller who wants market evidence"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A motivated first-time seller"
+        },
+        {
+          "kind": "paragraph",
+          "text": "A seller who values a fast, easy workflow"
+        },
+        {
+          "kind": "paragraph",
+          "text": "2-3 Epics"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Price checking"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ease of use"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Security"
+        },
+        {
+          "kind": "paragraph",
+          "text": "User stories:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to check a price with my camera so I can spend less time researching it manually."
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a collector of trading cards, I want to see the fair market value of a card I find in a thrift store, so I know whether to purchase it or not."
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want the price of what I'm selling to be realistic to market, so as the product sells in reasonable time."
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a connoisseur, I want to gain expert knowledge of art, history, or fine antiques so I can know price and the actuality of the piece."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Define Acceptance Criteria:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "When the user logs into the app, the camera scanner opens automatically."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Given the user has the app. When a user scans a product, then it displays its average price."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Given the user has the app. When a user scans a product that doesn't have price data, then it display its potential average price."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Given the app gave us a price, When It lists the product for sale, then it lists it at a marker rate."
+        },
+        {
+          "kind": "paragraph",
+          "text": "When the user scans a historical artifact, it identifies its components and displays its worth."
+        }
+      ]
+    },
+    {
+      "id": "synthetic-personas",
+      "title": "Synthetic Personas",
+      "group": "Product Management",
+      "date": "Fall 2026",
+      "summary": "Four fictional seller profiles, a primary journey, stakeholders, and a proposed validation plan.",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Purpose and intended audience",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "Resellio is designed to help people turn photos of used items into marketplace listings. Our primary audience is people who sell items online occasionally and need help identifying an item, choosing a price, or writing the listing. Frequent resellers are a secondary audience whose needs can inform later features."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These personas are hypothetical profiles based on Team Green’s problem statement and product backlog. They help us decide what to build first and what to test with real sellers."
+        },
+        {
+          "kind": "heading",
+          "text": "The first-time seller",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The first-time seller wants to sell a used game console. He knows the brand, but several versions look alike, and he’s unsure which one he owns. Today, he compares photos online and looks for a model number on the console."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Product need. Show a suggested identification, flag uncertain details, and let the first-time seller confirm or correct them before generating the listing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "User story. As a first-time seller, I want to verify or correct the suggested model so I can describe my item accurately."
+        },
+        {
+          "kind": "heading",
+          "text": "The seller who wants a fair price",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The price-focused seller is selling a cordless drill. He knows the model and searches marketplace listings himself. Prices are hard to compare because some listings include a battery and charger while others are for the drill alone."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Product need. Show similar items and the details that affect price, such as condition and included accessories. Label asking prices and completed-sale prices clearly when those data are available."
+        },
+        {
+          "kind": "paragraph",
+          "text": "User story. As a seller deciding what to charge, I want to see the comparable items behind the price recommendation so I can judge whether it fits my drill."
+        },
+        {
+          "kind": "heading",
+          "text": "The seller who values convenience",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The convenience-focused seller is clearing out unused household items. She starts with a stand mixer. She usually takes a photo and then puts off posting the item because she still has to write the title and description."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Product need. Generate an editable draft from the item details and make it easy to copy or export once she’s happy with it."
+        },
+        {
+          "kind": "paragraph",
+          "text": "User story. As a seller clearing out unused items, I want an editable listing draft so I can post it without writing the description from scratch."
+        },
+        {
+          "kind": "heading",
+          "text": "The frequent reseller",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The frequent reseller sells secondhand items regularly. They take photos in batches and track unfinished listings in a spreadsheet. When several items are in progress, it’s easy to lose track of which photos and prices belong to each listing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Product need. Keep each item’s photos and draft together so the frequent reseller can resume unfinished work. Bulk scanning could save time once the single-item workflow is working."
+        },
+        {
+          "kind": "paragraph",
+          "text": "User story. As a frequent reseller, I want to reopen unfinished listings with their photos and details intact so I can finish each one without repeating my research."
+        },
+        {
+          "kind": "heading",
+          "text": "Primary seller journey",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The first-time seller uploads a photo of his console. Resellio recognizes the console family and flags the exact model as uncertain. the first-time seller checks the label and corrects the model. Resellio finds comparable listings and suggests a price. the first-time seller reviews the generated title and description, adds that he’s including a controller, and copies the draft to post."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If Resellio finds too few relevant comparisons, it explains why it can’t recommend a reliable price. the first-time seller can enter his own price and still finish the listing. A rare trading card with few matches for the exact edition is another way to test this fallback."
+        },
+        {
+          "kind": "heading",
+          "text": "Other stakeholders",
+          "level": 4
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Stakeholder",
+              "What matters to them"
+            ],
+            [
+              "Buyers",
+              "Accurate model, condition, and accessory details help them decide whether to buy."
+            ],
+            [
+              "Marketplace operators",
+              "Required fields and publishing rules affect how Resellio can export or publish listings."
+            ],
+            [
+              "Team Green and the course instructor",
+              "The backlog, prototype, and test results show how the team chose its scope and what it has demonstrated."
+            ]
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "How the personas shape the MVP",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "The three occasional seller profiles define the first usable workflow: upload one item, check its details, review available price evidence, and create an editable listing that can be copied or exported. This scope lets the team test the entire seller journey with a single item. the frequent reseller’s needs inform later work such as saved drafts, listing history, and bulk scanning. Direct marketplace publishing can follow when the team has a stable listing format and access to a supported marketplace integration."
+        },
+        {
+          "kind": "heading",
+          "text": "Validation plan",
+          "level": 4
+        },
+        {
+          "kind": "paragraph",
+          "text": "Ask a small group of real sellers to bring a used item and try creating a listing without coaching. Record whether they complete the draft, where they hesitate, and what they correct. Use what we observe to update the personas and prioritize the backlog."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Assumption",
+              "What we’ll observe",
+              "How it could change the backlog"
+            ],
+            [
+              "Sellers notice when the item identification is uncertain.",
+              "Can they find and correct a wrong model?",
+              "Make the uncertain field and correction step easier to find."
+            ],
+            [
+              "Price comparisons help sellers choose what to charge.",
+              "Can they explain which listings match their item and why?",
+              "Improve how we filter or display comparable listings."
+            ],
+            [
+              "A generated draft makes listing easier.",
+              "Which fields do sellers rewrite, and can they finish without help?",
+              "Improve the draft fields that require the most rework."
+            ],
+            [
+              "Frequent sellers need to resume work across items.",
+              "Can they return to the right draft and match its photos to the item?",
+              "Use the result to decide when saved drafts and bulk scanning belong on the roadmap."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-backlog",
+      "title": "Product Backlog",
+      "group": "Product Management",
+      "date": "October 1, 2026",
+      "summary": "18 original stories across three themes and seven epics, including MVP and later-release ideas.",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Project Backlog"
+        },
+        {
+          "kind": "heading",
+          "text": "Theme 1: Object Recognition Camera System",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 1: Camera and Object Recognition",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 1.1: Camera Viewfinder",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to take pictures directly through the application so that I can quickly scan an item."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Implement a camera interface with a live viewfinder and capture button."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Allow users to preview, retake, and upload photographs."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 1.2: AI Image Analysis",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want the system to analyze multiple photographs so that it can identify the item accurately."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Connect the application to a computer vision model through an API."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Send one or more photographs to the model and retrieve product identification results."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 1.3: Product Information Categorization",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want the detected product information automatically organized so that it can be used to create a listing."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Extract product information such as brand, model, category, color, and specifications."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Convert the extracted information into a standardized data format."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 1.4: Transfer Product Data",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want identified product information automatically transferred to the listing system so that I do not have to enter it manually."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Create a backend interface to transfer categorized product information."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Validate the information and pass it to the pricing and listing pipeline."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 2: Bulk Scanning",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 2.1: Scan Multiple Items",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a frequent seller, I want to scan several products in one session so that I can create listings more efficiently."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Allow users to create separate image groups for multiple items."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Process each item independently through the recognition pipeline."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 2.2: Bulk Processing Queue",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a frequent seller, I want to track multiple items being processed so that I can review them as they become available."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Develop a queue for processing multiple products."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Display processing status and results for each item."
+        },
+        {
+          "kind": "heading",
+          "text": "Theme 2: Product Pricing and Listing Generation",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Goal: Determine an appropriate selling price and automatically generate marketplace-ready listings."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 3: Market Research and Pricing",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 3.1: Comparable Product Search",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want the system to research similar products so that I can understand their current market value."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Integrate an available marketplace API or comparable-sales data source."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Search for matching products using the identified brand, model, category, and condition."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 3.2: Price Recommendation",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want a recommended selling price so that I do not have to research pricing manually."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Develop a pricing algorithm using comparable market data."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Generate a recommended price or price range and display supporting comparisons."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 4: Automated Listing Generation",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 4.1: Generate Product Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want the system to automatically generate a complete listing so that I can avoid writing descriptions manually."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Use the product information to generate a title, description, category, and specifications."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Combine the generated content with the recommended selling price."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 4.2: Review Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to preview the listing before publishing so that I can verify its accuracy."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Create a listing preview interface containing photographs, title, description, and price."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Display the extracted information and flag missing or uncertain details."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 4.3: Modify Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to edit the generated information so that I can correct mistakes or change the selling price."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Make listing fields editable."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Save changes and update the listing preview."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 4.4: Cancel Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to cancel a generated listing so that I am not required to publish unwanted listings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Add a cancel/discard option to the listing interface."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Require confirmation before permanently discarding an unsaved listing."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 5: Marketplace Integration",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 5.1: Publish Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to confirm a completed listing and publish it to a supported marketplace so that I can avoid entering the information again."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Integrate an authorized marketplace API for listing creation."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Submit the approved listing and display publication success or failure."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 5.2: Export Listing",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to export my generated listing so that I can use it on marketplaces without supported publishing APIs."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Generate an exportable listing containing product details, price, and photographs."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Provide options to copy or download the listing information."
+        },
+        {
+          "kind": "heading",
+          "text": "Theme 3: User Accounts and Seller Management",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "Goal: Allow sellers to manage their accounts, generated listings, and previous work."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 6: Account System",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 6.1: Account Registration and Login",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to create an account so that my listings and information can be saved securely."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Implement account registration, login, and logout using a secure authentication service."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Create user records and associate saved listings with their owners."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 6.2: User Profile",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to manage my account information so that I can personalize my selling experience."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Create a basic profile management interface."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Save user preferences such as preferred marketplace and listing defaults."
+        },
+        {
+          "kind": "heading",
+          "text": "Epic 7: Listing Management",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Story 7.1: Save Draft Listings",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to save unfinished listings so that I can return to them later."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Store draft listings and their associated product information in a database."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Allow users to reopen and continue editing saved drafts."
+        },
+        {
+          "kind": "heading",
+          "text": "Story 7.2: Listing History",
+          "level": 3
+        },
+        {
+          "kind": "paragraph",
+          "text": "As a seller, I want to view previously generated listings so that I can track what I have created."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 1: Create a dashboard displaying saved, exported, and published listings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Task 2: Implement filtering and viewing of individual listing details."
+        }
+      ]
+    },
+    {
       "id": "potential-vision",
       "title": "Potential Vision",
-      "group": "Product and delivery",
+      "group": "Product Management",
       "date": "October 20, 2026",
       "summary": "Proposed architecture and implementation notes. Sample items, prices, results, and code illustrate the design.",
       "blocks": [
@@ -936,7 +2890,7 @@ window.RESELLIO_PROJECT_DOC = {
     {
       "id": "potential-road-map",
       "title": "Potential Road Map",
-      "group": "Product and delivery",
+      "group": "Product Management",
       "date": "October 20, 2026",
       "summary": "Proposed development sequence. Dates, technology choices, sample data, and evaluation figures are planning examples.",
       "blocks": [
@@ -2189,77 +4143,6 @@ window.RESELLIO_PROJECT_DOC = {
       ]
     },
     {
-      "id": "final-project-proposals",
-      "title": "Final Project Proposals",
-      "group": "Product and delivery",
-      "date": "September 10, 2026",
-      "summary": "Early product ideas considered before selecting the resale workflow.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Team Exercise - Final Project Proposal"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Final Project Proposal"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Main Ideas to Implement"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Computer Vision"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Physical Items"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Final Ideas:"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Selling Pipeline using computer vision + gen AI",
-            "Ecommerce system",
-            "Android Barcode Scanner",
-            "Smart Parking System - Shoebox"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "Other class project ideas"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Selling pipeline AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Lunar rover"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Chatbot for therapy AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Grocery store AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Medical diagnose AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Pool table game improvement AI"
-        }
-      ]
-    },
-    {
       "id": "user-story-exercise",
       "title": "User Story Exercise",
       "group": "Unrelated",
@@ -2354,378 +4237,6 @@ window.RESELLIO_PROJECT_DOC = {
       ]
     },
     {
-      "id": "project-stories-and-personas",
-      "title": "Project Stories and Personas",
-      "group": "Product and delivery",
-      "date": "September 10, 2026",
-      "summary": "Early brainstorming draft. The later personas and MVP backlog revise these scenarios and expectations.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Team Exercise - Final Project Proposal"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Project: Selling pipeline using computer vision + Gen AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "For one of your projects"
-        },
-        {
-          "kind": "paragraph",
-          "text": "User Personas"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Define 2-3 Epics"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Choose one epic and write draft user stories"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Focus on quality(INVEST)"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Define acceptance Criterial"
-        },
-        {
-          "kind": "paragraph",
-          "text": "User Personas:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "A price-focused seller who wants market evidence"
-        },
-        {
-          "kind": "paragraph",
-          "text": "A motivated first-time seller"
-        },
-        {
-          "kind": "paragraph",
-          "text": "A seller who values a fast, easy workflow"
-        },
-        {
-          "kind": "paragraph",
-          "text": "2-3 Epics"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Price checking"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Ease of use"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Security"
-        },
-        {
-          "kind": "paragraph",
-          "text": "User stories:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to check a price with my camera so I can spend less time researching it manually."
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a collector of trading cards, I want to see the fair market value of a card I find in a thrift store, so I know whether to purchase it or not."
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want the price of what I'm selling to be realistic to market, so as the product sells in reasonable time."
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a connoisseur, I want to gain expert knowledge of art, history, or fine antiques so I can know price and the actuality of the piece."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Define Acceptance Criteria:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "When the user logs into the app, the camera scanner opens automatically."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Given the user has the app. When a user scans a product, then it displays its average price."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Given the user has the app. When a user scans a product that doesn't have price data, then it display its potential average price."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Given the app gave us a price, When It lists the product for sale, then it lists it at a marker rate."
-        },
-        {
-          "kind": "paragraph",
-          "text": "When the user scans a historical artifact, it identifies its components and displays its worth."
-        }
-      ]
-    },
-    {
-      "id": "group-swot",
-      "title": "Group SWOT",
-      "group": "Project management",
-      "date": "Fall 2026",
-      "summary": "Team-level observations about technical strengths, skill coverage, scope, and availability.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Strengths",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Coding experience, adaptability, and the ability to learn new tools quickly."
-        },
-        {
-          "kind": "heading",
-          "text": "Weaknesses",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Limited depth in AI expertise and a risk that the project scope could grow too quickly."
-        },
-        {
-          "kind": "heading",
-          "text": "Opportunities",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Develop a portfolio, build a professional network, and apply lessons from other workflows."
-        },
-        {
-          "kind": "heading",
-          "text": "Threats",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Scheduling conflicts and uncertainty about entry-level work."
-        },
-        {
-          "kind": "heading",
-          "text": "Brainstorming method",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "The team proposed using Miro to organize ideas visually."
-        }
-      ]
-    },
-    {
-      "id": "sprint-1-retro",
-      "title": "Sprint 1 Retro",
-      "group": "Project management",
-      "date": "September 17, 2026",
-      "summary": "Retrospective from the product selection and team formation phase.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Team Exercise - Sprint 1 Retrospective"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Strengths are coding, adaptability, ambition."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Learning goals implement new ideas we've not done, such as computer vision and automated workflows."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Tools and processes we used were generative AI chatbots and our personal knowledge bases."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Final project proposal:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Automated Selling Pipeline using computer vision + gen AI"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Potential ones:\nSmart Parking System - Shoebox"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Ecommerce system"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Team performance observations:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Strong ideas, eager to learn, eager to start on the actual work vs planning."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Start: Incorporate more tools (miro , jira, etc), give due outs, throw out more ideas. start using git hub"
-        },
-        {
-          "kind": "heading",
-          "text": "Stop: Failing to backbrief, thinking too small",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Continue: Weekly meetings, friday weekly reports, shared documents",
-          "level": 3
-        }
-      ]
-    },
-    {
-      "id": "problem-statement",
-      "title": "Problem Statement",
-      "group": "Product and delivery",
-      "date": "September 17, 2026",
-      "summary": "Two versions of the situation, complication, question, and answer.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Team Exercise - Problem Statement"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Problem statement framework"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Situation - Complication - Question - Answer"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Online marketplaces make it easy for individuals to sell used or unwanted items to a large audience. However, creating a quality listing still requires the seller to identify the item, research its specifications, determine an appropriate market price, and write an accurate listing."
-        },
-        {
-          "kind": "paragraph",
-          "text": "This process can be time-consuming and inconsistent, especially when sellers do not know the exact product model, specifications, or current resale value. Sellers may underprice or overprice items, create incomplete listings, or decide that the effort required to research and list an item is not worth the potential return. Because of this, many don’t even continue the idea of selling."
-        },
-        {
-          "kind": "paragraph",
-          "text": "How can we simplify and automate the process of identifying, pricing, and creating online resale listings while still providing users with accurate and useful product information?"
-        },
-        {
-          "kind": "paragraph",
-          "text": "We propose an AI-powered resale listing pipeline that uses computer vision to analyze photographs of an item, identify the product and its relevant attributes, retrieve comparable market data, recommend a selling price, and automatically generate a marketplace-ready listing for the user to review and publish."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Quick SCQA Statement:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Online marketplaces provide individuals with convenient access to potential buyers, but creating an effective listing still requires several manual steps, including product identification, research, pricing, and description writing. These steps can be time-consuming and difficult for sellers who lack detailed product knowledge or experience determining resale value. How can the selling process be simplified while still producing accurate and competitive listings? Team Green proposes an AI-powered resale pipeline that uses computer vision, market data, and generative AI to identify an item from photographs, estimate an appropriate selling price, and automatically create a complete marketplace-ready listing."
-        }
-      ]
-    },
-    {
-      "id": "sprint-2-retro",
-      "title": "Sprint 2 Retro",
-      "group": "Project management",
-      "date": "October 1, 2026",
-      "summary": "The team recorded the project selection and the start of MVP planning.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Week 2 Retro"
-        },
-        {
-          "kind": "heading",
-          "text": "Progress",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We selected our final project: an automated selling pipeline using computer vision and generative AI. We also began defining the MVP and main features."
-        },
-        {
-          "kind": "heading",
-          "text": "Start",
-          "level": 3
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Use Jira and GitHub.",
-            "Assign tasks and due dates.",
-            "Start testing computer vision and AI tools.",
-            "Begin small prototypes."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "Stop",
-          "level": 3
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Delaying development.",
-            "Leaving responsibilities unclear.",
-            "Adding features before the MVP is defined."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "Continue",
-          "level": 3
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Weekly meetings.",
-            "Friday reports.",
-            "Shared documents.",
-            "Team feedback and communication."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "Overall",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Sprint 2 helped us move from brainstorming toward a defined project. Our next step is to finalize the tech stack and begin development."
-        }
-      ]
-    },
-    {
-      "id": "elevator-pitch",
-      "title": "Elevator Pitch",
-      "group": "Product and delivery",
-      "date": "October 1, 2026",
-      "summary": "Early pitch for the intended seller workflow.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Pitch",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Resellio is a proposed tool that helps a seller turn a product photo into a listing. The planned workflow identifies the brand, model, and relevant specifications, searches for comparable items, suggests a price where the evidence supports it, and generates a title and description for the seller to review. The goal is to reduce the time sellers spend identifying, researching, pricing, and describing items."
-        }
-      ]
-    },
-    {
       "id": "gardening-exercise",
       "title": "Gardening Exercise",
       "group": "Unrelated",
@@ -2808,1518 +4319,6 @@ window.RESELLIO_PROJECT_DOC = {
               "Camera recognition."
             ]
           ]
-        }
-      ]
-    },
-    {
-      "id": "product-backlog",
-      "title": "Product Backlog",
-      "group": "Product and delivery",
-      "date": "October 1, 2026",
-      "summary": "18 original stories across three themes and seven epics, including MVP and later-release ideas.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Project Backlog"
-        },
-        {
-          "kind": "heading",
-          "text": "Theme 1: Object Recognition Camera System",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 1: Camera and Object Recognition",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 1.1: Camera Viewfinder",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to take pictures directly through the application so that I can quickly scan an item."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Implement a camera interface with a live viewfinder and capture button."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Allow users to preview, retake, and upload photographs."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 1.2: AI Image Analysis",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want the system to analyze multiple photographs so that it can identify the item accurately."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Connect the application to a computer vision model through an API."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Send one or more photographs to the model and retrieve product identification results."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 1.3: Product Information Categorization",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want the detected product information automatically organized so that it can be used to create a listing."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Extract product information such as brand, model, category, color, and specifications."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Convert the extracted information into a standardized data format."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 1.4: Transfer Product Data",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want identified product information automatically transferred to the listing system so that I do not have to enter it manually."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Create a backend interface to transfer categorized product information."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Validate the information and pass it to the pricing and listing pipeline."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 2: Bulk Scanning",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 2.1: Scan Multiple Items",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a frequent seller, I want to scan several products in one session so that I can create listings more efficiently."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Allow users to create separate image groups for multiple items."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Process each item independently through the recognition pipeline."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 2.2: Bulk Processing Queue",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a frequent seller, I want to track multiple items being processed so that I can review them as they become available."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Develop a queue for processing multiple products."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Display processing status and results for each item."
-        },
-        {
-          "kind": "heading",
-          "text": "Theme 2: Product Pricing and Listing Generation",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Goal: Determine an appropriate selling price and automatically generate marketplace-ready listings."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 3: Market Research and Pricing",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 3.1: Comparable Product Search",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want the system to research similar products so that I can understand their current market value."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Integrate an available marketplace API or comparable-sales data source."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Search for matching products using the identified brand, model, category, and condition."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 3.2: Price Recommendation",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want a recommended selling price so that I do not have to research pricing manually."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Develop a pricing algorithm using comparable market data."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Generate a recommended price or price range and display supporting comparisons."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 4: Automated Listing Generation",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 4.1: Generate Product Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want the system to automatically generate a complete listing so that I can avoid writing descriptions manually."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Use the product information to generate a title, description, category, and specifications."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Combine the generated content with the recommended selling price."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 4.2: Review Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to preview the listing before publishing so that I can verify its accuracy."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Create a listing preview interface containing photographs, title, description, and price."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Display the extracted information and flag missing or uncertain details."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 4.3: Modify Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to edit the generated information so that I can correct mistakes or change the selling price."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Make listing fields editable."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Save changes and update the listing preview."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 4.4: Cancel Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to cancel a generated listing so that I am not required to publish unwanted listings."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Add a cancel/discard option to the listing interface."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Require confirmation before permanently discarding an unsaved listing."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 5: Marketplace Integration",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 5.1: Publish Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to confirm a completed listing and publish it to a supported marketplace so that I can avoid entering the information again."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Integrate an authorized marketplace API for listing creation."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Submit the approved listing and display publication success or failure."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 5.2: Export Listing",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to export my generated listing so that I can use it on marketplaces without supported publishing APIs."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Generate an exportable listing containing product details, price, and photographs."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Provide options to copy or download the listing information."
-        },
-        {
-          "kind": "heading",
-          "text": "Theme 3: User Accounts and Seller Management",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Goal: Allow sellers to manage their accounts, generated listings, and previous work."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 6: Account System",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 6.1: Account Registration and Login",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to create an account so that my listings and information can be saved securely."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Implement account registration, login, and logout using a secure authentication service."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Create user records and associate saved listings with their owners."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 6.2: User Profile",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to manage my account information so that I can personalize my selling experience."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Create a basic profile management interface."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Save user preferences such as preferred marketplace and listing defaults."
-        },
-        {
-          "kind": "heading",
-          "text": "Epic 7: Listing Management",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Story 7.1: Save Draft Listings",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to save unfinished listings so that I can return to them later."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Store draft listings and their associated product information in a database."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Allow users to reopen and continue editing saved drafts."
-        },
-        {
-          "kind": "heading",
-          "text": "Story 7.2: Listing History",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "As a seller, I want to view previously generated listings so that I can track what I have created."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 1: Create a dashboard displaying saved, exported, and published listings."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Task 2: Implement filtering and viewing of individual listing details."
-        }
-      ]
-    },
-    {
-      "id": "rice-prioritization",
-      "title": "RICE Prioritization",
-      "group": "Project management",
-      "date": "Fall 2026",
-      "summary": "Estimated reach, impact, confidence, and effort for 11 proposed features.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "RICE Prioritization Method",
-          "level": 3
-        },
-        {
-          "kind": "heading",
-          "text": "Purpose",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "Resellio aims to help sellers turn item photographs into marketplace listings using computer vision, comparable-market research, pricing recommendations, and generative AI."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We will use RICE to compare planned features, protect the core MVP, and decide where to focus limited development time."
-        },
-        {
-          "kind": "heading",
-          "text": "RICE Method",
-          "level": 4
-        },
-        {
-          "kind": "heading",
-          "text": "RICE Score = (Reach × Impact × Confidence) ÷ Effort",
-          "level": 3
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Factor",
-              "Definition",
-              "Measurement"
-            ],
-            [
-              "Reach",
-              "Number of users expected to benefit during the selected period.",
-              "Users per month"
-            ],
-            [
-              "Impact",
-              "Expected benefit to each affected user.",
-              "3 = massive, 2 = high, 1 = medium, 0.5 = low, 0.25 = minimal"
-            ],
-            [
-              "Confidence",
-              "Confidence in the reach, impact, and effort estimates.",
-              "Percentage entered as a decimal"
-            ],
-            [
-              "Effort",
-              "Combined work needed to implement, integrate, and test the feature.",
-              "Person-weeks"
-            ]
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "A person-week represents one person’s full-time work for one week. For our student team, elapsed calendar time will depend on actual availability."
-        },
-        {
-          "kind": "heading",
-          "text": "Planning Assumptions",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "These scores are estimates, not measured customer results or completed development work."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "We assume an illustrative group of 100 active sellers per month to make reach estimates comparable.",
-            "Core workflow features are expected to serve most sellers.",
-            "Bulk scanning and direct publishing are expected to serve smaller groups.",
-            "Confidence is lower where recognition quality, external data access, or marketplace integration remains uncertain.",
-            "Effort represents incremental work on each feature, assuming its prerequisites exist. Shared setup work should be estimated separately."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "Proposed RICE Scores",
-          "level": 4
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Rank",
-              "Feature",
-              "Reach",
-              "Impact",
-              "Confidence",
-              "Effort",
-              "RICE Score"
-            ],
-            [
-              "1",
-              "Single-item photo upload",
-              "100",
-              "3",
-              "90%",
-              "2",
-              "135.0"
-            ],
-            [
-              "2",
-              "Listing review, editing, and uncertainty confirmation",
-              "100",
-              "2",
-              "90%",
-              "2",
-              "90.0"
-            ],
-            [
-              "3",
-              "Generic listing export/copy",
-              "80",
-              "2",
-              "90%",
-              "2",
-              "72.0"
-            ],
-            [
-              "4",
-              "AI listing generation",
-              "100",
-              "3",
-              "70%",
-              "3",
-              "70.0"
-            ],
-            [
-              "5",
-              "Product recognition and structured data",
-              "100",
-              "3",
-              "60%",
-              "4",
-              "45.0"
-            ],
-            [
-              "6",
-              "Comparable-product search",
-              "100",
-              "3",
-              "50%",
-              "4",
-              "37.5"
-            ],
-            [
-              "7",
-              "Market-based price recommendation",
-              "100",
-              "2",
-              "70%",
-              "4",
-              "35.0"
-            ],
-            [
-              "8",
-              "Multiple photographs per item",
-              "60",
-              "2",
-              "70%",
-              "3",
-              "28.0"
-            ],
-            [
-              "9",
-              "Accounts, saved drafts, and listing history",
-              "60",
-              "2",
-              "70%",
-              "5",
-              "16.8"
-            ],
-            [
-              "10",
-              "Direct publishing to one marketplace",
-              "60",
-              "2",
-              "40%",
-              "6",
-              "8.0"
-            ],
-            [
-              "11",
-              "Bulk scanning and processing queue",
-              "25",
-              "2",
-              "50%",
-              "5",
-              "5.0"
-            ]
-          ]
-        },
-        {
-          "kind": "heading",
-          "text": "Example calculation — AI listing generation",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "(100 × 3 × 0.70) ÷ 3 = 70.0"
-        },
-        {
-          "kind": "heading",
-          "text": "Reasoning Behind the Estimates",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "Photo upload enables the entire workflow and has relatively clear implementation requirements."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Review and editing help sellers correct inaccurate identification or generated content. Confirmation should address uncertain or missing details, while editing remains available to users."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Generic export provides a usable output before direct marketplace publishing is available."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Listing generation delivers a major part of the product’s value by reducing writing effort. Its reliability depends on accurate product information and controls against invented details."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Recognition and structured data are essential prerequisites. Their lower confidence reflects uncertainty about identifying exact models and returning consistent information."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Comparable search and pricing provide market evidence for recommendations. Access to suitable data and matching genuinely comparable products require early investigation."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Multiple photographs may improve recognition, particularly when labels or model numbers are not visible in the first image. Its priority should increase if testing shows single-image recognition is inadequate."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Accounts and history support repeat use but do not need to block the first technical proof of concept."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Direct publishing and bulk scanning add convenience but introduce integration complexity or serve a smaller initial audience."
-        },
-        {
-          "kind": "heading",
-          "text": "Recommended Development Sequence",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "RICE rank does not automatically determine implementation order. Dependencies and technical risks also affect sequencing."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Establish the foundation: repository, development environment, frontend/backend connection, and photo upload.",
-            "Prove recognition: return validated product data and let users correct uncertain results.",
-            "Prove market-data access: investigate comparable sources early, then implement search and pricing.",
-            "Complete the core workflow: generate listings, support review/editing, and provide generic export.",
-            "Expand based on evidence: add multiple images, persistence, direct publishing, and bulk processing as justified."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "paragraph",
-          "text": "Although recognition and comparable search score below some simpler features, they should be tested early because the product depends on their feasibility."
-        },
-        {
-          "kind": "heading",
-          "text": "Review Process",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "At each sprint-planning meeting, Team Green should:"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Replace assumptions with prototype results, user feedback, and actual development effort.",
-            "Recalculate scores when scope or external-service access changes.",
-            "Split large feature groups into smaller user stories before sprint commitment.",
-            "Record why dependencies, security requirements, or risk reduction justify working outside the numerical ranking."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "paragraph",
-          "text": "RICE will provide a consistent basis for discussion while the team retains responsibility for the final priorities."
-        }
-      ]
-    },
-    {
-      "id": "raci-matrix-proposals",
-      "title": "RACI Matrix Proposals",
-      "group": "Project management",
-      "date": "October 8, 2026",
-      "summary": "Three approaches the team considered for assigning work.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "RACI Matrix Exercise"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Identify two potential ways to set up a RACI chart."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Good evening, Our group came up with three potential methods to set up a RACI chart."
-        },
-        {
-          "kind": "paragraph",
-          "text": "One method is using SWOT to determine strengths and assign tasks using that info."
-        },
-        {
-          "kind": "paragraph",
-          "text": "The second method having the spring lead assumes command and assigning tasks via third party tools, such as jira."
-        },
-        {
-          "kind": "paragraph",
-          "text": "The third method is self assigning via third party tools such as jira."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Our final decision is on the next doc."
-        }
-      ]
-    },
-    {
-      "id": "raci-matrix",
-      "title": "RACI Matrix",
-      "group": "Project management",
-      "date": "October 22, 2026",
-      "summary": "Proposed epic-level assignments with anonymous participant labels.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Matrix Method Reasoning"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Team Green will organize its RACI matrix around the major epics in the product backlog. Each epic represents a substantial functional area of the AI-powered selling pipeline and therefore provides a logical level at which to assign long-term responsibility and accountability."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We selected an epic-based RACI rather than organizing responsibilities around individual stories or tasks because epics should remain relatively stable throughout the two-semester project. Individual stories and tasks will change as the product develops and as the team progresses through different sprints. Jira will be used to assign those smaller pieces of work, while the RACI matrix will define the team's broader and longer-term ownership."
-        },
-        {
-          "kind": "paragraph",
-          "text": "The approach also connects directly to Team Green's SWOT analysis. The team identified scope creep as a weakness, so assigning one accountable owner to each epic provides a clear person responsible for protecting the requirements and scope of that workstream. The team also identified having only one member with significant AI/ML experience as a weakness. Rather than assigning all AI work exclusively to that person, the RACI can pair the AI specialist with other responsible developers so that knowledge is transferred across the team."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Because the product consists of several connected systems, the RACI also helps manage dependencies."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Epic ownership encourages broader software-engineering experience."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Each epic has a defined owner, but the Consulted roles ensure that information is passed correctly between connected areas."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Stories and tasks are too granular for long-term RACI ownership."
-        },
-        {
-          "kind": "paragraph",
-          "text": "If the RACI were based on individual tasks, Team Green would need to continuously rebuild the matrix."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Proposed Team Green RACI Matrix"
-        },
-        {
-          "kind": "paragraph",
-          "text": "This is an example distribution that will be continually adjusted based on each team's ongoing performance."
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Epic",
-              "Member 1",
-              "Member 2",
-              "Member 3",
-              "Member 4"
-            ],
-            [
-              "Camera & Object Recognition",
-              "R",
-              "C",
-              "A",
-              "I"
-            ],
-            [
-              "Bulk Scanning",
-              "C",
-              "A",
-              "R",
-              "I"
-            ],
-            [
-              "Market Research & Pricing",
-              "C",
-              "I",
-              "R",
-              "A"
-            ],
-            [
-              "Automated Listing Generation",
-              "A",
-              "R",
-              "C",
-              "I"
-            ],
-            [
-              "Marketplace Integration",
-              "R",
-              "C",
-              "I",
-              "A"
-            ],
-            [
-              "Account System",
-              "A",
-              "R",
-              "I",
-              "C"
-            ],
-            [
-              "Listing Management",
-              "C",
-              "R",
-              "A",
-              "I"
-            ]
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "RACI Role Definitions Recap"
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Role",
-              "Meaning",
-              "Team Green Application"
-            ],
-            [
-              "R — Responsible",
-              "Performs or coordinates the work.",
-              "Actively develops, tests, researches, or implements the epic."
-            ],
-            [
-              "A — Accountable",
-              "Ultimately owns the result.",
-              "Ensures the epic satisfies requirements, acceptance criteria, and scope."
-            ],
-            [
-              "C — Consulted",
-              "Provides input before decisions are made.",
-              "Provides technical expertise or information because another epic depends on the work."
-            ],
-            [
-              "I — Informed",
-              "Receives updates about progress and decisions.",
-              "Needs awareness of the epic but does not participate in every decision."
-            ]
-          ]
-        },
-        {
-          "kind": "paragraph",
-          "text": "Notes:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "The most important distinction is between Responsible and Accountable. The Responsible member performs the work, while the Accountable member owns the final result. Accountability does not mean that person must personally complete every task."
-        }
-      ]
-    },
-    {
-      "id": "risk-matrix",
-      "title": "RCI Potential Risks / Risk Matrix",
-      "group": "Project management",
-      "date": "October 13, 2026",
-      "summary": "Ten planning risks in cause, risk, and impact format with proposed responses.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "RCI Potential Risks"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Come up with 10 potential risks regarding the project."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Computer vision may fall short",
-            "Unexpected API charges",
-            "Incorrect item identification and buyer confidence",
-            "Information security",
-            "Managing availability and workloads",
-            "Single point of failure",
-            "Underestimating amount of work required",
-            "Marketability / not enough of a differentiator between other products",
-            "Data or source-code loss",
-            "Underestimating monetary costs"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "Rewrite risks in CRI (Cause Risk Impact ) format."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Due to inexperience with camera vision, our intended camera vision may not function properly. Which will result in delays due to requiring additional training.",
-            "Due to billing misconfiguration, API cost overrun may happen, which will result in exceeding API budget.",
-            "Due to Camera vision not recognizing an item, an object might be misrepresented. Which will result in lowered confidence.",
-            "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, which will result in security incidents, loss of trust, or potential compliance concerns.",
-            "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, which will result in security incidents, loss of trust, or potential compliance concerns.",
-            "Due to critical knowledge or responsibilities being concentrated with one team member, a single point of failure may occur, which will result in delays if that member becomes unavailable.",
-            "Due to underestimating the complexity and amount of work required, the team may not complete planned features on schedule, which will result in scope reduction, missed deadlines, or reduced product quality.",
-            "Due to existing products we can try fixing the flaws they are not focusing on which will result in a better product.",
-            "Due to repository misconfiguration, accidental deletion, or poor version-control practices, project data or source code may be lost, which will result in rework, delays, or loss of development progress.",
-            "Due to underestimating infrastructure, API, cloud, hosting, or software costs, total project expenses may exceed expectations, which will result in budget limitations or the need to reduce planned functionality."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "Risk Matrix"
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "#",
-              "Risk",
-              "Probability",
-              "Impact",
-              "Risk Score",
-              "Priority",
-              "Proposed Mitigation"
-            ],
-            [
-              "1",
-              "Due to inexperience with computer vision, the intended camera vision system may not function properly, resulting in development delays and additional training requirements.",
-              "0.65",
-              "0.85",
-              "0.55",
-              "High",
-              "Begin computer-vision testing early, create a proof of concept, research multiple models/APIs, identify an alternate recognition method."
-            ],
-            [
-              "2",
-              "Due to billing misconfiguration, API cost overruns may occur, resulting in exceeding the API budget.",
-              "0.35",
-              "0.7",
-              "0.25",
-              "Medium",
-              "Ensure we configure API spending limits, usage alerts, quotas, and development/test limits before production use."
-            ],
-            [
-              "3",
-              "Due to computer vision incorrectly recognizing an item, an object may be misrepresented, resulting in reduced customer confidence and inaccurate listings.",
-              "0.6",
-              "0.8",
-              "0.48",
-              "High",
-              "Display confidence scores, allow users to review/edit identified information, and require confirmation before publishing a listing."
-            ],
-            [
-              "4",
-              "Due to improper security practices or vulnerabilities in the application, user or account information may be exposed, resulting in security incidents, loss of trust, or compliance concerns.",
-              "0.3",
-              "0.9",
-              "0.27",
-              "Medium",
-              "Use secure authentication methods, proper encryption, least-privilege permissions, secure API-key storage, dependency updates, and security testing."
-            ],
-            [
-              "5",
-              "Due to limited team availability and competing responsibilities, manpower resources may not be allocated effectively, resulting in missed deadlines or incomplete project work.",
-              "0.65",
-              "0.75",
-              "0.49",
-              "High",
-              "Use sprint planning, Jira assignments, regular meetings, workload balancing, and early communication when deadlines may be missed."
-            ],
-            [
-              "6",
-              "Due to critical knowledge or responsibilities being concentrated with one team member, a single point of failure may occur, resulting in delays if that member becomes unavailable.",
-              "0.5",
-              "0.8",
-              "0.4",
-              "Medium",
-              "Cross-train team members, document important systems, use code reviews, and ensure at least two members understand each critical component."
-            ],
-            [
-              "7",
-              "Due to underestimating the complexity and amount of work required, the team may not complete planned features on schedule, resulting in scope reduction, missed deadlines, or reduced product quality.",
-              "0.75",
-              "0.85",
-              "0.64",
-              "High",
-              "Maintain a clearly defined MVP, estimate work during sprint planning, prioritize core features, and move nonessential features to the future backlog."
-            ],
-            [
-              "8",
-              "Due to existing competing products, Team Green's product may not provide enough differentiation, resulting in reduced marketability or user interest.",
-              "0.55",
-              "0.65",
-              "0.36",
-              "Medium",
-              "Analyze competing products, identify weaknesses or missing features, and focus the product on areas where competitors provide a poor or incomplete experience."
-            ],
-            [
-              "9",
-              "Due to repository misconfiguration, accidental deletion, or poor version-control practices, project data or source code may be lost, resulting in rework, delays, or loss of development progress.",
-              "0.25",
-              "0.85",
-              "0.21",
-              "Low",
-              "Use GitHub with protected branches, pull requests, regular commits, backups, access controls, and documented repository procedures."
-            ],
-            [
-              "10",
-              "Due to underestimating infrastructure, API, cloud, hosting, or software costs, total project expenses may exceed expectations, resulting in budget limitations or reduced functionality.",
-              "0.45",
-              "0.6",
-              "0.27",
-              "Medium",
-              "Estimate expected costs early, prioritize identifying free/student tiers, monitor usage, establish a project budget, and identify lower-cost alternatives."
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "week-3-retro",
-      "title": "Week 3 Retro",
-      "group": "Project management",
-      "date": "October 20, 2026",
-      "summary": "Historical reflection on forming the team, clarifying roles, and starting a prototype.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "We believe we are in the forming stage."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Here some reasons we are in the forming stage:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Haven't defined specific roles, delegation has not been required yet."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Main work has not started/identified."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We believe the thing missing to get us to the next stage is our main workload is still undefined."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should start the process of getting our MVP up and running."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
-        }
-      ]
-    },
-    {
-      "id": "sprint-4-retro",
-      "title": "Sprint 4 Retro",
-      "group": "Project management",
-      "date": "October 19–30, 2026",
-      "summary": "Historical reflection on beginning the MVP, acting on feedback, and deciding incrementally.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Start",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should start the process of getting our MVP up and running."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Action our feedback"
-        },
-        {
-          "kind": "heading",
-          "text": "Stop",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
-        },
-        {
-          "kind": "heading",
-          "text": "Continue",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
-        }
-      ]
-    },
-    {
-      "id": "presentation-retrospective",
-      "title": "Presentation Retrospective",
-      "group": "Project management",
-      "date": "Fall 2026",
-      "summary": "Team feedback after Presentation 1, including the business and technical balance and rehearsal needs.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "What the team observed",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "The team estimated Presentation 1 was 70% business and 30% technical."
-        },
-        {
-          "kind": "heading",
-          "text": "Ideas for the final presentation",
-          "level": 3
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Open with a stronger hook.",
-            "Explain the implementation plan and business case more clearly.",
-            "Prepare together and run at least one full rehearsal.",
-            "Apply the lessons from public-speaking class.",
-            "Show the synthetic personas as ideal customer profiles for discussion.",
-            "Keep the key information on the slides and switch away only when the evidence requires it."
-          ],
-          "ordered": false
-        }
-      ]
-    },
-    {
-      "id": "synthetic-personas",
-      "title": "Synthetic Personas",
-      "group": "Product and delivery",
-      "date": "Fall 2026",
-      "summary": "Four fictional seller profiles, a primary journey, stakeholders, and a proposed validation plan.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Purpose and intended audience",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "Resellio is designed to help people turn photos of used items into marketplace listings. Our primary audience is people who sell items online occasionally and need help identifying an item, choosing a price, or writing the listing. Frequent resellers are a secondary audience whose needs can inform later features."
-        },
-        {
-          "kind": "paragraph",
-          "text": "These personas are hypothetical profiles based on Team Green’s problem statement and product backlog. They help us decide what to build first and what to test with real sellers."
-        },
-        {
-          "kind": "heading",
-          "text": "The first-time seller",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The first-time seller wants to sell a used game console. He knows the brand, but several versions look alike, and he’s unsure which one he owns. Today, he compares photos online and looks for a model number on the console."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Product need. Show a suggested identification, flag uncertain details, and let the first-time seller confirm or correct them before generating the listing."
-        },
-        {
-          "kind": "paragraph",
-          "text": "User story. As a first-time seller, I want to verify or correct the suggested model so I can describe my item accurately."
-        },
-        {
-          "kind": "heading",
-          "text": "The seller who wants a fair price",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The price-focused seller is selling a cordless drill. He knows the model and searches marketplace listings himself. Prices are hard to compare because some listings include a battery and charger while others are for the drill alone."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Product need. Show similar items and the details that affect price, such as condition and included accessories. Label asking prices and completed-sale prices clearly when those data are available."
-        },
-        {
-          "kind": "paragraph",
-          "text": "User story. As a seller deciding what to charge, I want to see the comparable items behind the price recommendation so I can judge whether it fits my drill."
-        },
-        {
-          "kind": "heading",
-          "text": "The seller who values convenience",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The convenience-focused seller is clearing out unused household items. She starts with a stand mixer. She usually takes a photo and then puts off posting the item because she still has to write the title and description."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Product need. Generate an editable draft from the item details and make it easy to copy or export once she’s happy with it."
-        },
-        {
-          "kind": "paragraph",
-          "text": "User story. As a seller clearing out unused items, I want an editable listing draft so I can post it without writing the description from scratch."
-        },
-        {
-          "kind": "heading",
-          "text": "The frequent reseller",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The frequent reseller sells secondhand items regularly. They take photos in batches and track unfinished listings in a spreadsheet. When several items are in progress, it’s easy to lose track of which photos and prices belong to each listing."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Product need. Keep each item’s photos and draft together so the frequent reseller can resume unfinished work. Bulk scanning could save time once the single-item workflow is working."
-        },
-        {
-          "kind": "paragraph",
-          "text": "User story. As a frequent reseller, I want to reopen unfinished listings with their photos and details intact so I can finish each one without repeating my research."
-        },
-        {
-          "kind": "heading",
-          "text": "Primary seller journey",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The first-time seller uploads a photo of his console. Resellio recognizes the console family and flags the exact model as uncertain. the first-time seller checks the label and corrects the model. Resellio finds comparable listings and suggests a price. the first-time seller reviews the generated title and description, adds that he’s including a controller, and copies the draft to post."
-        },
-        {
-          "kind": "paragraph",
-          "text": "If Resellio finds too few relevant comparisons, it explains why it can’t recommend a reliable price. the first-time seller can enter his own price and still finish the listing. A rare trading card with few matches for the exact edition is another way to test this fallback."
-        },
-        {
-          "kind": "heading",
-          "text": "Other stakeholders",
-          "level": 4
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Stakeholder",
-              "What matters to them"
-            ],
-            [
-              "Buyers",
-              "Accurate model, condition, and accessory details help them decide whether to buy."
-            ],
-            [
-              "Marketplace operators",
-              "Required fields and publishing rules affect how Resellio can export or publish listings."
-            ],
-            [
-              "Team Green and the course instructor",
-              "The backlog, prototype, and test results show how the team chose its scope and what it has demonstrated."
-            ]
-          ]
-        },
-        {
-          "kind": "heading",
-          "text": "How the personas shape the MVP",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "The three occasional seller profiles define the first usable workflow: upload one item, check its details, review available price evidence, and create an editable listing that can be copied or exported. This scope lets the team test the entire seller journey with a single item. the frequent reseller’s needs inform later work such as saved drafts, listing history, and bulk scanning. Direct marketplace publishing can follow when the team has a stable listing format and access to a supported marketplace integration."
-        },
-        {
-          "kind": "heading",
-          "text": "Validation plan",
-          "level": 4
-        },
-        {
-          "kind": "paragraph",
-          "text": "Ask a small group of real sellers to bring a used item and try creating a listing without coaching. Record whether they complete the draft, where they hesitate, and what they correct. Use what we observe to update the personas and prioritize the backlog."
-        },
-        {
-          "kind": "table",
-          "rows": [
-            [
-              "Assumption",
-              "What we’ll observe",
-              "How it could change the backlog"
-            ],
-            [
-              "Sellers notice when the item identification is uncertain.",
-              "Can they find and correct a wrong model?",
-              "Make the uncertain field and correction step easier to find."
-            ],
-            [
-              "Price comparisons help sellers choose what to charge.",
-              "Can they explain which listings match their item and why?",
-              "Improve how we filter or display comparable listings."
-            ],
-            [
-              "A generated draft makes listing easier.",
-              "Which fields do sellers rewrite, and can they finish without help?",
-              "Improve the draft fields that require the most rework."
-            ],
-            [
-              "Frequent sellers need to resume work across items.",
-              "Can they return to the right draft and match its photos to the item?",
-              "Use the result to decide when saved drafts and bulk scanning belong on the roadmap."
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sprint-5-retro",
-      "title": "Sprint 5 Retro",
-      "group": "Project management",
-      "date": "November 2–13, 2026",
-      "summary": "Historical reflections and proposed next steps during Sprint 5.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Start",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should start the process of getting our MVP up and running."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Action our feedback"
-        },
-        {
-          "kind": "heading",
-          "text": "Stop",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
-        },
-        {
-          "kind": "heading",
-          "text": "Continue",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue doing retrospectives to identify improvements/weaknesses."
-        }
-      ]
-    },
-    {
-      "id": "presentation-2-preparation",
-      "title": "Presentation 2 Preparation",
-      "group": "Project management",
-      "date": "Fall 2026",
-      "summary": "Early checklist and outline for Presentation 2. See Presentations for the later final talk plan.",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Presentation 2 Preparation"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Identify what we need to do for presentation"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Show the fictional seller profiles, using a screenshot or a static HTML display if helpful."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Gather screenshots of work that is available to demonstrate."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Rehearse within the assigned time."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Update jira with:"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Record completed work with accurate dates."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Schedule next-term work in weekly increments."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Track presentation and prototype preparation."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Proof of concept"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Implementation details were still open when these notes were written."
-        },
-        {
-          "kind": "heading",
-          "text": "Basic Outline",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "Title and introductions"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "What Resellio is",
-            "Problem statement",
-            "Intended audience and synthetic seller profiles",
-            "Minimum viable product (MVP)",
-            "Proof of concept (POC)",
-            "RACI roles and supporting screenshot",
-            "Risk assessment and supporting screenshot",
-            "Jira walkthrough and supporting screenshot",
-            "Architecture overview and component flowchart",
-            "Conclusion and questions"
-          ],
-          "ordered": true
-        }
-      ]
-    },
-    {
-      "id": "sprint-6-retro",
-      "title": "Sprint 6 Retro",
-      "group": "Project management",
-      "date": "November 16–27, 2026",
-      "summary": "Historical reflections recorded for Sprint 6, including the need to start the MVP and continue team routines.",
-      "blocks": [
-        {
-          "kind": "heading",
-          "text": "Start",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should start the process of getting our MVP up and running."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We intend to identify our tech stack, our languages were going to use, and start prototyping"
-        },
-        {
-          "kind": "paragraph",
-          "text": "Action our feedback"
-        },
-        {
-          "kind": "heading",
-          "text": "Stop",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should stop delaying development while waiting for every part of the project to be completely defined. Some decisions can be refined as development progresses."
-        },
-        {
-          "kind": "heading",
-          "text": "Continue",
-          "level": 3
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue holding regular weekly meetings, communicating openly, and listening to feedback from all team members."
-        },
-        {
-          "kind": "paragraph",
-          "text": "We should continue doing retrospectives to identify improvements/weaknesses."
         }
       ]
     }
