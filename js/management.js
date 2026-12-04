@@ -12,7 +12,15 @@
   const content = browser.querySelector("[data-management-content]");
   const records = new Map(tabs.map((tab) => [tab.id, tab]));
   const links = new Map();
-  const groups = new Map();
+  const defaultGroup = "Project Management";
+  const groupOrder = [
+    "Project Overview",
+    "Product Management",
+    defaultGroup,
+    "Sprint Retrospectives",
+    "Unrelated"
+  ];
+  const groups = new Map(groupOrder.map((name) => [name, []]));
 
   function element(tag, text) {
     const node = document.createElement(tag);
@@ -21,12 +29,13 @@
   }
 
   for (const tab of tabs) {
-    const groupName = tab.group || "Project management";
+    const groupName = tab.group || defaultGroup;
     if (!groups.has(groupName)) groups.set(groupName, []);
     groups.get(groupName).push(tab);
   }
 
   for (const [groupName, groupTabs] of groups) {
+    if (!groupTabs.length) continue;
     const list = element("ul");
     const label = element("p", groupName);
     label.className = "management-group";
@@ -125,7 +134,7 @@
       links.get(openDocumentId)?.removeAttribute("aria-current");
       links.get(id).setAttribute("aria-current", "location");
       picker.value = id;
-      context.textContent = [tab.group || "Project management", tab.date].filter(Boolean).join(" · ");
+      context.textContent = [tab.group || defaultGroup, tab.date].filter(Boolean).join(" · ");
       title.textContent = tab.title;
       summary.textContent = tab.summary || "";
       summary.hidden = !tab.summary;
