@@ -12,10 +12,9 @@
   const content = browser.querySelector("[data-management-content]");
   const records = new Map(tabs.map((tab) => [tab.id, tab]));
   const links = new Map();
-  const overviewGroup = "Project Overview";
   const defaultGroup = "Project Management";
   const groupOrder = [
-    overviewGroup,
+    "Project Overview",
     "Product Management",
     defaultGroup,
     "Sprint Retrospectives",
@@ -38,16 +37,12 @@
   for (const [groupName, groupTabs] of groups) {
     if (!groupTabs.length) continue;
     const list = element("ul");
-    let options = picker;
-    if (groupName !== overviewGroup) {
-      const label = element("p", groupName);
-      label.className = "management-group";
-      nav.append(label);
-      options = element("optgroup");
-      options.label = groupName;
-      picker.append(options);
-    }
-    nav.append(list);
+    const label = element("p", groupName);
+    label.className = "management-group";
+    nav.append(label, list);
+    const options = element("optgroup");
+    options.label = groupName;
+    picker.append(options);
 
     for (const tab of groupTabs) {
       const item = element("li");
